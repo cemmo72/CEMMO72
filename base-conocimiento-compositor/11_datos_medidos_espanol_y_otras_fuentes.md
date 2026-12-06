@@ -106,7 +106,7 @@ La riqueza de vocabulario **crece** entre estas colecciones, pero **no es una se
 - En Robbie Williams **los acordes prestados son mucho más comunes** que en Billboard: tres de cada cuatro canciones usan ♭VII.
 
 **Conclusiones para el programa [D]:**
-1. El **movimiento de la raíz** (cuartas y quintas ascendentes, segundas mayores) es **estable entre colecciones**: es un buen **a priori** para cualquier generador de progresiones.
+1. El **movimiento de la raíz** (cuartas y quintas ascendentes, segundas mayores) es **estable entre estas cuatro colecciones de pop-rock**, pero **no entre repertorios**: en estándares de lead sheet las cuartas ascendentes llegan al 43 % (§3). Es un buen **a priori para pop-rock**, no para cualquier estilo.
 2. **El vocabulario armónico, el uso de séptimas y los acordes prestados varían mucho entre colecciones**: el programa debe tener **perfiles por estilo y época**, no una lista única, y los parámetros de "riqueza armónica" deben ser ajustables.
 3. **No asumir que el "I–V–vi–IV" domine el pop**: en estos datos aparece en ~6 % de las canciones.
 4. **No hay datos abiertos de pop posterior a 2002 ni de música latina, africana o asiática** fuera de RWC-Pop; esos perfiles hay que construirlos con anotaciones propias o licenciadas.

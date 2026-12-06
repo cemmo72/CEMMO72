@@ -17,8 +17,8 @@ Reglas de todo el repositorio: cada dato lleva su fuente o su método; lo medido
 | `05_…` y `06_…` | Verso y canción en unas 45 lenguas y tradiciones, con tabla de cobertura. |
 | `07_oficio_…`, `08_…`, `09_…` | Técnicas del oficio leídas en texto completo: letra, melodía, armonía, forma, arreglo, títulos, narrativa, retórica, recursos melódicos. |
 | `10_voz_ritmo_letra_balada_y_datos.md` | Voz humana, pulso y compás, herramientas de Pattison, balada y **seis medidas sobre corpus** (melodías, armonía, prosodia del inglés, melodía-acordes, letras). |
-| `11_datos_medidos_espanol_y_otras_fuentes.md` | Verso español (4.466 sonetos) y armonía de cuatro colecciones de pop-rock. |
-| `12_letras_y_poesia_medidas_por_idioma_y_genero.md` | Letras en español, árabe, mandarín y por género en inglés; metros persas; pantun; gacela; telugu. |
+| `11_datos_medidos_espanol_y_otras_fuentes.md` | Verso español (4.466 sonetos), armonía de cuatro colecciones de pop-rock y de partituras de estándares (Wikifonia). |
+| `12_letras_y_poesia_medidas_por_idioma_y_genero.md` | Letras en español, árabe, mandarín y por género en inglés; metros persas; pantun; gacela; telugu; sílaba por nota en canciones infantiles coreanas e inglesas. |
 | `analisis_corpus/` | Código y resultados de todas las medidas. |
 
 ---
@@ -43,7 +43,7 @@ Todos son **a priori** que el programa debe poder **sustituir por perfiles medid
 | Variable | Valor | Fuente |
 |---|---|---|
 | Acordes más frecuentes (I / IV / V / ♭VII / vi) | 25 / 21 / 16 / 7 / 6 % (200 canciones, 1950-1990) | `10` §6.2 |
-| Movimiento de raíz: cuarta↑ / quinta↑ / segunda mayor↑ | ~28 / ~22 / ~16 % (estable en 4 colecciones) | `10` §6.2, `11` §2 |
+| Movimiento de raíz en pop-rock: cuarta↑ / quinta↑ / segunda mayor↑ | ~28 / ~22 / ~16 % (estable en 4 colecciones); **en estándares de lead sheet: 43 / 18 / 10 %** | `10` §6.2, `11` §2-3 |
 | Acordes distintos por canción | 5-6 (Billboard 6; Robbie Williams 8; RWC-Pop 11) | `11` §2 |
 | Ritmo armónico | mediana de 1 compás por acorde; 37-40 % de un compás, 36 % de medio | `10` §6.2 |
 | I–V–vi–IV en canciones | ~6 % (no es dominante); I–IV–I–IV, 24-32 % | `11` §2 |
