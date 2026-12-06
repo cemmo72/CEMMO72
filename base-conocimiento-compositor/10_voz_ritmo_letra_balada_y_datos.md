@@ -77,9 +77,38 @@ Fuente: Wikipedia, leída en texto completo (con disputas señaladas); casi toda
 
 ## 6. Análisis propio de un corpus de canciones populares (medido, reproducible)
 
-**Corpus:** colección Essen de canciones populares incluida en la librería de análisis music21 (baladas alemanas, canciones infantiles, canciones de Erk, Böhme, Fink, Zuccalmaglio, canciones de Luxemburgo, Irlanda, Chequia y **canciones populares chinas** del grupo "han") más *Aird's Airs* (melodías escocesas). **Método:** se tomó la voz superior de cada melodía; se estimó la tonalidad con el analizador de la librería; se midieron intervalos, ámbito, posición del clímax, grados de escala, repetición de compases y forma por grupos de cuatro compases (semejanza de intervalos ≥ 0,7). **Código:** `analyze.py` (en el entorno de trabajo; ver §7 para su inclusión en el repositorio).
+**Corpus:** colección Essen de canciones populares incluida en la librería de análisis music21 (baladas alemanas, canciones infantiles, canciones de Erk, Böhme, Fink, Zuccalmaglio, canciones de Luxemburgo, Irlanda, Chequia y **canciones populares chinas** del grupo "han") más *Aird's Airs* (melodías escocesas). **Método:** se tomó la voz superior de cada melodía; se estimó la tonalidad con el analizador de la librería; se midieron intervalos, ámbito, posición del clímax, grados de escala, repetición de compases y forma por grupos de cuatro compases (semejanza de intervalos ≥ 0,7). **Código y datos de salida (reproducibles):** `analisis_corpus/analyze.py`, `analisis_corpus/aggregate.py` y `analisis_corpus/summary.json`.
 
-*(Resultados de este corpus: se añaden en la sección 6.1 cuando termina el cálculo.)*
+### 6.1 Resultados medidos (9.682 melodías; 550.801 intervalos) [M]
+
+**Límites antes de usar estos números:** es música **popular y folclórica transcrita** (siglos XVIII-XX, sobre todo europea y china), **no pop actual**; cada canción es una sola estrofa de la voz superior, sin letra ni armonía; la tonalidad la estima un algoritmo (en las melodías pentatónicas chinas puede equivocarse de centro); la "forma" por grupos de cuatro compases es aproximada. Sirven como **datos de partida sobre cómo se mueve una melodía cantable**, no como reglas de éxito.
+
+**Intervalos entre notas consecutivas (todo el corpus):** grado conjunto (1-2 semitonos) **47,4 %**; tercera (3-4) **19,9 %**; nota repetida **19,2 %**; cuarta a quinta (5-7) **10,1 %**; salto de 8-12 semitonos **3,2 %**; más de una octava **0,1 %**. Es decir, **cerca del 87 % de los movimientos son grado, tercera o nota repetida**. El 46,3 % de los intervalos con movimiento son ascendentes.
+
+**Ámbito de la melodía:** mediana **13 semitonos** (octava más un semitono); **46,6 %** cabe en una octava y **69,4 %** en una novena (14 semitonos). Escocia (*Aird's Airs*, melodías de aire) es la excepción: mediana 17 y solo 9,8 % en una octava.
+
+**Qué ocurre después de un salto (≥ 5 semitonos), 73.613 casos:**
+| Intervalo previo | Cambia de dirección | Misma dirección | Repite nota |
+|---|---|---|---|
+| Paso (1-2 st), 254.767 casos | 35,0 % | 51,1 % | 13,9 % |
+| Tercera (3-4 st) | 49,1 % | 33,4 % | 17,4 % |
+| Salto 5-7 st | 54,8 % | 21,0 % | 24,3 % |
+| Salto ≥ 8 st | **66,1 %** | 12,9 % | 21,0 % |
+- Tras un salto grande, **la melodía suele volver en sentido contrario** (66 % tras ≥ 8 semitonos) y **raramente sigue en la misma dirección** (13 %). Tras un paso, en cambio, lo más probable es **seguir en la misma dirección** (51 %). Los saltos descendentes se recuperan en sentido contrario con más frecuencia (62,4 %) que los ascendentes (54,5 %). Se confirma con datos la regla de oficio de "compensar un salto con movimiento en sentido contrario", aunque aquí solo el **21,6 %** de los casos recupera además por grado (1-2 semitonos).
+
+**Clímax (nota más aguda):** posición mediana en el **35 %** de la melodía; solo el **30,2 %** de las canciones tiene la nota más aguda **una sola vez** (clímax único), lo normal es repetirla. La **segunda mitad** de la melodía es más grave que la primera en el **40,8 %** de las canciones (en las canciones chinas, **73 %**, con el clímax al comienzo, mediana 9 % de la melodía: contorno claramente descendente).
+
+**Inicio y final (grado de la escala sobre la tónica estimada):** terminan en la **tónica el 69,0 %**, en la tercera el 9,8 % (4 semitonos, en mayor) y en la quinta el 9,1 %. **Empiezan en la quinta el 47,7 %** y en la tónica el 30,0 %: muchísimas canciones comienzan con anacrusa sobre la dominante. En las canciones chinas el final está repartido entre tónica (41,2 %) y quinta (39,1 %); puede reflejar su pentatonía y no un error, pero **no se verificó**.
+
+**Notas de la escala (porcentaje de notas, mayor):** tónica 19,1 %; segundo grado 15,8 %; tercero 19,6 %; cuarto 9,9 %; quinto 21,6 %; sexto 8,6 %; séptimo 4,5 %; notas cromáticas <1 % cada una. Es decir, **tónica, tercero y quinto suman ~60 %** de las notas. En menor: tónica 19,7 %, tercero menor 16,8 %, cuarto 16,9 %, quinto 19,7 %, y el séptimo bajo un 8,5 %.
+
+**Modo (estimado):** **78,1 % mayor**, 21,9 % menor (las alemanas 85 % mayor; las chinas 57,5 % mayor).
+
+**Compás:** 2/4 (26,2 %), 4/4 (25,2 %), 3/4 (15,9 %), 6/8 (12,9 %), 3/8 (3,7 %). Mediana de **14 compases** por melodía (Escocia e Irlanda, 17).
+
+**Repetición y forma (grupos de 4 compases):** el **16,0 %** de los compases repite exactamente el contorno de intervalos de un compás anterior (Irlanda 24,4 %, Escocia 22,7 %). Las formas más frecuentes: **ABCD 24,7 %** (cuatro frases distintas), **AABC 13,9 %**, ABCDE 7,6 %, **AABA 4,9 %**, AABB 3,5 %, ABCB 3,2 %. Las melodías irlandesas se distinguen: **AABA 19,2 %**. Interpretación: en estas canciones **la frase se repite menos de lo que sugieren las plantillas de pop** (que tienen versos y estribillos repetidos); aquí cada canción es una sola estrofa.
+
+**Uso para el programa [D]:** estas distribuciones son **a priori** razonables para generar melodías cantables (sobre todo la mezcla de intervalos, la compensación tras saltos, el ámbito de una octava y la alta presencia de tónica-tercera-quinta), pero hay que **medir el mismo conjunto de variables sobre un corpus de canciones pop con licencia de análisis, por idioma y época**, antes de fijar umbrales de calidad.
 
 ---
 
