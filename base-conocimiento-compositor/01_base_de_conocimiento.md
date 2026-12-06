@@ -10,9 +10,9 @@ Cada afirmación lleva una etiqueta de certeza. Nada se rellena de memoria sin d
 |---|---|
 | **[F]** | Fuente: la afirmación sale de una página consultada en esta investigación. Se enlaza la URL. Son resúmenes de búsqueda, no lectura de la obra completa, salvo que se indique. |
 | **[M]** | Manual: conocimiento estándar de teoría musical y métrica. Es consenso de cualquier manual, pero **no se contrastó con un enlace en esta sesión**. Hay que citar un manual concreto antes de darlo por cerrado. |
-| **[P]** | Por medir: dato numérico o estadístico que **no** se afirma aquí. El programa debe calcularlo desde datasets reales (sección 9), no hardcodearlo. |
+| **[P]** | Por medir: dato numérico o estadístico que **no** se afirma aquí. El programa debe calcularlo desde datasets reales (sección 7), no hardcodearlo. |
 
-Lo que NO está en este documento a propósito: BPM "típicos" por género, porcentajes de uso de progresiones, "fórmulas secretas de hits" sin fuente. Los BPM y las estadísticas se tratan como [P].
+Lo que NO está en este documento a propósito: BPM "típicos" por género, porcentajes de uso de progresiones, "fórmulas secretas de hits" sin fuente. Los BPM y las estadísticas se tratan como [P]. Los temas legales y comerciales quedan fuera de este documento.
 
 Limitación declarada: las búsquedas devolvieron resúmenes, y varias fuentes son divulgativas (blogs, Wikipedia, tiendas). Donde la fuente es débil se dice.
 
@@ -88,7 +88,7 @@ Estándar de manual **[M]**: intervalos, escalas y modos, tríadas y séptimas, 
 - Pendiente de verificar existencia y contenido: Jack Perricone, *Melody in Songwriting* (Berklee Press). La búsqueda no devolvió nada; **no se afirma nada sobre su contenido**.
 
 ### 4.2 Principios de oficio que el programa debe operacionalizar
-Estos son principios de oficio de la tradición (escena concreta, detalle específico, evitar cliché, "mostrar y no explicar"). **[M]**: son consenso de práctica, no hallazgos empíricos. Cada uno debe convertirse en un chequeo medible (sección 8).
+Estos son principios de oficio de la tradición (escena concreta, detalle específico, evitar cliché, "mostrar y no explicar"). **[M]**: son consenso de práctica, no hallazgos empíricos. Cada uno debe convertirse en un chequeo medible (sección 7).
 
 ---
 
@@ -104,7 +104,7 @@ Estos son principios de oficio de la tradición (escena concreta, detalle espec�
 
 ### 5.3 Rima
 - Consonante: coinciden todos los sonidos desde la última vocal acentuada; asonante: solo las vocales desde ahí. [F] [UNC Charlotte](https://pages.charlotte.edu/rgleaves/wp-content/uploads/sites/664/2014/06/Versification.pdf) y [Quia](https://www.quia.com/files/quia/users/sragonzalez_wright/AP_SPA_LIT/Spanish_versification_-_Practica.pdf) (la búsqueda sobre RAE no devolvió fuente RAE para rima, así que esa parte descansa en material universitario).
-- Este es el punto donde un LLM falla más: **no fiarse de su intuición de sílabas ni de rima**. Usar código determinista (sección 8).
+- Este es el punto donde un LLM falla más: **no fiarse de su intuición de sílabas ni de rima**. Usar código determinista (sección 7).
 
 ---
 
@@ -123,31 +123,19 @@ Principio: en vez de tablas de "características por género" escritas a mano, e
 
 ---
 
-## 7. Derechos de autor y ética (riesgo real para un programa)
-
-- **Autoría de obras con IA (EE. UU.)**: la Oficina de Copyright (Parte 2, 29 enero 2025) concluye que las salidas de IA generativa solo se protegen si una persona determinó suficientes elementos expresivos; los prompts por sí solos no bastan. Usar IA como ayuda no descalifica una obra, y selección/arreglo humano puede protegerse. No recomendó cambiar la ley. [F] [copyright.gov](https://www.copyright.gov/newsnet/2025/1060.html) · [Library of Congress](https://blogs.loc.gov/copyright/2025/02/inside-the-copyright-offices-report-copyright-and-artificial-intelligence-part-2-copyrightability/) · [Reed Smith](https://www.reedsmith.com/en/perspectives/2025/02/copyright-office-anticipated-part-two-report-ai-addressing-copyrightability)
-  - Implicación: si el usuario quiere derechos sobre la canción, debe haber **intervención humana demostrable** (editar, arreglar, elegir). El programa debería registrar qué decidió el humano.
-  - Esto es jurisdicción de EE. UU. Otras jurisdicciones difieren: **no verificado aquí**.
-- **Plagio por progresiones**: en "Thinking Out Loud" (Sheeran), el Segundo Circuito (nov. 2024) halló que los elementos compartidos eran demasiado comunes para proteger, y el Tribunal Supremo se negó a revisar el caso el 16 jun. 2025 sin dar razones, es decir, **no falló sobre el fondo**. [F] [CTV](https://www.ctvnews.ca/entertainment/article/supreme-court-declines-to-hear-copyright-appeal-that-alleged-ed-sheeran-copied-marvin-gaye-song/) · [RouteNote](https://routenote.com/blog/u-s-supreme-court-ends-thinking-out-loud-copyright-battle/)
-  - Implicación: las progresiones comunes son de uso libre en la práctica, pero **melodía y letra específicas no**. El programa necesita un comprobador de similitud contra corpus.
-- **Entrenamiento con obras protegidas**: UMG y Warner resolvieron con Udio (oct./nov. 2025) y Warner con Suno; Sony sigue litigando contra ambos; UMG contra Suno, y GEMA y Koda tienen reclamaciones contra Suno. Suno planea modelos con licencia en 2026. Estado a fecha de las fuentes; **no se confirmó el estado actual en diciembre de 2026**. [F] [MBW (UMG-Udio)](https://www.musicbusinessworldwide.com/universal-music-settles-udio-lawsuit-strikes-deal-for-licensed-ai-music-platform) · [MBW (WMG-Suno)](https://www.musicbusinessworldwide.com/warner-music-group-settles-with-suno/) · [Rolling Stone](https://www.rollingstone.com/music/music-features/suno-warner-music-group-AI-music-settlement-lawsuit-1235472868/)
-  - Implicación: **elegir datasets de entrenamiento con licencia clara**. Esto es un riesgo del proyecto, no un detalle.
-
----
-
-## 8. Cómo debe ser el programa (diseño a partir de lo anterior)
+## 7. Cómo debe ser el programa (diseño a partir de lo anterior)
 
 Esto es una propuesta de ingeniería, no un hecho de investigación.
 
-### 8.1 Principio central
+### 7.1 Principio central
 Un LLM solo **no** compone a nivel experto: falla en conteo de sílabas, acento y rima en español (§5), y tiende a la media estadística, es decir, al cliché. La arquitectura debe combinar:
 1. **LLM** para ideación, imagen, narrativa y reescritura.
 2. **Código determinista** para sílabas, acento, rima, métrica contra notas, similitud y cumplimiento de forma.
 3. **Datos reales** para progresiones, contornos y estadísticas de género.
 4. **Bucle de crítica y revisión** con rúbrica.
-5. **Humano en el bucle** (también necesario para derechos, §7).
+5. **Humano en el bucle** para juzgar calidad artística.
 
-### 8.2 Flujo
+### 7.2 Flujo
 1. **Entrevista (brief)**: género, subgénero, idioma, tema, emoción, intensidad 1-10, público, referencias, tipo, duración, perspectiva, estructura. Es el flujo que pide el usuario: no escribir sin completarlo.
 2. **Plan interno**: conflicto, objetivo emocional, hook principal y secundario, imágenes, metáfora dominante, arco emocional, estabilidad por sección (§1.1).
 3. **Forma**: secciones con función (§1.2), duración objetivo.
@@ -156,7 +144,7 @@ Un LLM solo **no** compone a nivel experto: falla en conteo de sílabas, acento 
 6. **Críticos**: prosodia, rima, clichés, imágenes concretas, coherencia emocional, similitud con obras existentes.
 7. **Revisión iterativa** hasta cumplir umbrales; salida solo del resultado final, como pide el usuario.
 
-### 8.3 Chequeos medibles (convertir el oficio en pruebas)
+### 7.3 Chequeos medibles (convertir el oficio en pruebas)
 - Cada línea: conteo de sílabas cantadas = notas asignadas; acento tónico sobre pulso fuerte.
 - Rima: tipo (consonante/asonante) coherente con la estabilidad pretendida.
 - Lista de frases-cliché por idioma (se construye con corpus, no de memoria).
@@ -165,29 +153,26 @@ Un LLM solo **no** compone a nivel experto: falla en conteo de sílabas, acento 
 - Emoción: valencia/activación objetivo vs. medida, por separado en música y letra (§3).
 - Similitud: comparación contra corpus con umbral; nunca copiar melodía ni versos.
 
-### 8.4 Herramientas y datasets (existencia verificada; licencias a revisar)
+### 7.4 Herramientas y datasets (existencia verificada)
 - **POP909**: 909 canciones pop, melodía vocal, instrumento principal y acompañamiento de piano en MIDI alineados con el audio; anotaciones de tempo, pulso, tonalidad y acordes. [F] [GitHub](https://www.github.com/music-x-lab/POP909-Dataset) · [arXiv 2008.07142](https://arxiv.org/abs/2008.07142)
 - **Lakh MIDI**: cerca de 176.000 MIDIs (las cifras varían por fuente), **sin metadatos**. [F] [Anticipatory Music Transformer](https://arxiv.org/pdf/2306.08620)
 - **Hooktheory** (TheoryTab/Trends): ver §2.2. Revisar sus términos de uso antes de entrenar o raspar datos. **[no verificado]**
 - music21 (toolkit de musicología computacional): la búsqueda no devolvió fuente. **No verificado en esta sesión.**
-- Licencias de estos datasets para uso comercial: **no verificadas**. Son un punto crítico (§7).
 
 ---
 
-## 9. Lagunas pendientes (qué falta para que el documento sea completo y contrastado)
+## 8. Lagunas pendientes (qué falta para que el documento sea completo y contrastado)
 
 1. **Teoría base** [M]: cerrar con un manual concreto citado (armonía tonal, escalas/modos, ritmo).
 2. **Fichas por género**: investigar cada género de la lista del §6 con fuentes específicas y estadísticas desde datasets, sin cifras de memoria.
 3. **Estadísticas de forma y tempo por género y año**: calcularlas desde datos reales ([P]).
-4. **Letra en español**: corpus de letras con licencia para listar clichés y medir concreción; verificar reglas de sílaba tónica y monosílabos átonos.
+4. **Letra en español**: corpus de letras para listar clichés y medir concreción; verificar reglas de sílaba tónica y monosílabos átonos.
 5. **Lectura primaria**: leer los libros citados (Pattison, Webb, Huron, Margulis) en lugar de resúmenes. Los hallazgos de este documento son de segunda mano.
-6. **Derecho fuera de EE. UU.** (UE, España, México, Latinoamérica) y estado de los litigios a fecha actual.
-7. **Datasets**: licencias exactas y términos de uso.
 8. **Evaluación humana**: diseñar una prueba ciega con compositores profesionales para medir "calidad de experto". Sin esa prueba, la afirmación "nivel de compositor humano" no se puede demostrar.
 
 ---
 
-## 10. Bibliografía y enlaces consultados
+## 9. Bibliografía y enlaces consultados
 
 Todos consultados vía búsqueda web; el contenido citado son resúmenes de la búsqueda, no lectura completa, salvo indicación.
 
@@ -206,7 +191,4 @@ Todos consultados vía búsqueda web; el contenido citado son resúmenes de la b
 - Duración e intros: https://news.osu.edu/has-music-streaming-killed-the-instrumental-intro/ · https://www.billboard.com/?p=8514407 · https://www.hitsongsdeconstructed.com/wp-content/uploads/2026/03/2025-Staying-Power-Highlights-from-the-Report.pdf
 - Métrica y acento (español): https://pages.charlotte.edu/rgleaves/wp-content/uploads/sites/664/2014/06/Versification.pdf · https://revistas.uned.es/index.php/rhythmica/article/download/29141/22454/68507 · https://www.rae.es/libro-estilo-lengua-espa%C3%B1ola/acentuaci%C3%B3n
 - Géneros: https://www.berklee.edu/berklee-now/news/what-is-dembow-tracing-the-roots-of-a-global-phenomenon · https://daily.redbullmusicacademy.com/2013/07/dembow-a-loop-history · https://en.wikipedia.org/wiki/Salsa_(musical_structure) · https://ich.unesco.org/es/RL/la-bachata-dominicana-01514 · https://scalar.usc.edu/works/music-in-global-america/musica-nortena--tejano-music.106
-- Copyright IA: https://www.copyright.gov/newsnet/2025/1060.html · https://blogs.loc.gov/copyright/2025/02/inside-the-copyright-offices-report-copyright-and-artificial-intelligence-part-2-copyrightability/
-- Sheeran: https://www.ctvnews.ca/entertainment/article/supreme-court-declines-to-hear-copyright-appeal-that-alleged-ed-sheeran-copied-marvin-gaye-song/
-- Suno/Udio: https://www.musicbusinessworldwide.com/universal-music-settles-udio-lawsuit-strikes-deal-for-licensed-ai-music-platform · https://www.musicbusinessworldwide.com/warner-music-group-settles-with-suno/
 - Datasets: https://www.github.com/music-x-lab/POP909-Dataset · https://arxiv.org/abs/2008.07142 · https://arxiv.org/pdf/2306.08620
