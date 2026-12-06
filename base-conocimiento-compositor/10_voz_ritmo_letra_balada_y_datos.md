@@ -199,6 +199,18 @@ Fuente: Wikipedia, leída en texto completo (con disputas señaladas); casi toda
 
 **Uso para el programa [D]:** estas distribuciones sirven como **a priori** de un generador de melodías vocales de pop-rock en inglés (mezcla de intervalos con mucho de nota repetida, ámbito de ~una duodécima, finales de frase sobre tónica/quinta/tercera, compensación tras saltos, ritmo de corcheas). **Para otros estilos e idiomas hay que medir con corpus propios.**
 
+### 6.5 Cómo se relaciona la melodía con los acordes: 191 canciones, 58.604 notas (Rock Corpus) [M]
+
+**Método:** para cada nota de la melodía se buscó el acorde vigente en ese instante (las armonías y las melodías usan la misma rejilla de compases y se emparejaron por autor de la transcripción) y se comprobó si la nota pertenece al acorde (triada según mayúscula o minúscula del número romano; se añade la séptima si el símbolo la indica; se tratan aparte los acordes disminuidos, aumentados y con cuarta suspendida). **Código y resultados:** `analisis_corpus/melody_harmony.py` y `analisis_corpus/melody_harmony_summary.json`. **Límites:** la clasificación de notas del acorde es una aproximación (las extensiones como novena o sexta cuentan solo cuando el símbolo las incluye); rock y pop de 1950-1990 en inglés.
+
+- **El 61,6 % de las notas de la melodía son notas del acorde vigente.** Por tanto, **casi cuatro de cada diez notas son ajenas al acorde**, mucho más que en la música clásica.
+- **Según la posición:** **tiempo 1: 69,2 %**; tiempos 2-4: 62,8 %; corcheas débiles: 60,2 %; semicorcheas: 58,1 %. La probabilidad de nota de acorde sube en los tiempos fuertes, pero **la diferencia es de ~10 puntos**, no un salto.
+- **Fin de frase:** la **última nota de la frase es nota del acorde en el 73,2 %** de los casos.
+- **Notas ajenas al acorde:** solo el **33,9 %** son "de paso o bordadura" (llegan y salen por grado conjunto); el **39,0 %** cae en un tiempo (no en subdivisión débil). Es decir, en pop-rock **abundan las notas ajenas al acorde que no son de paso**, algo que las reglas clásicas de notas de paso no describen.
+- **Notas respecto de la raíz del acorde** (% de todas las notas): **raíz 22,5 %**, **quinta 21,4 %**, **tercera mayor 12,2 %**, segunda 9,4 %, cuarta 8,0 %, sexta 7,7 %, **séptima menor 7,0 %**, **tercera menor 7,0 %**, séptima mayor 2,2 %, sexta menor 1,2 %, cuarta aumentada 1,2 %. La **tercera menor sobre acordes mayores** (nota "azul") y la **séptima menor** (blues y mixolidio) pesan cada una un ~7 % de las notas.
+
+**Uso para el programa [D]:** una melodía creíble de pop-rock **no puede forzar que todas las notas sean notas del acorde** (en este corpus lo es el 62 %); conviene que el generador mantenga **~70 % de notas del acorde en el tiempo 1 y en el final de frase**, permita ~40 % de notas ajenas, y acepte **notas ajenas en tiempo** y notas "azules". Para otros géneros hay que medir de nuevo.
+
 ---
 
 ## 7. Lo que sigue sin cubrir
