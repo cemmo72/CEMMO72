@@ -27,3 +27,86 @@ Etiquetas: **[M]** medido por mí con el código del repositorio (`analisis_corp
 4. **Una de cada cinco líneas se encabalga**: un generador no debe forzar que cada verso sea una unidad sintáctica cerrada.
 5. Estos datos son de **poesía culta**; para **canción en español** (reguetón, balada, regional mexicano, salsa…) hay que medir con corpus de letras y música, que no he encontrado abiertos (ver §3).
 
+---
+
+## 2. Acordes de cuatro colecciones de pop-rock (ChoCo), medidos con el mismo procedimiento [M]
+
+**Corpus:** *ChoCo, the Chord Corpus* (Universidad de Bolonia, Zenodo, v1.0.0; artículo en *Scientific Data*): más de 20.000 anotaciones de acordes con su momento de inicio, de 18 fuentes. Se usaron cuatro colecciones de música popular: **Billboard** (890 canciones del Hot 100 de EE. UU., 1958-1991, tonalidad anotada), **USPop2002** (195 canciones de álbumes de pop y rock de EE. UU. de los años 80-2002, sin tonalidad anotada), **Robbie Williams** (124 canciones, UK, 1997-2002, tonalidad anotada) y **RWC-Pop** (100 canciones originales de pop de estilo japonés y occidental, grabadas hacia el año 2000, sin tonalidad anotada). **Código y resultados:** `analisis_corpus/choco_stats.py` y `analisis_corpus/choco_summary.json`.
+
+**Limitaciones importantes:**
+- **No incluye pop posterior a 2002.** Sigue sin haber datos abiertos de pop actual.
+- Las colecciones tienen **anotadores y criterios distintos**; las diferencias entre ellas **no son una serie temporal limpia**. Robbie Williams es un solo artista; RWC-Pop son piezas encargadas para investigación.
+- Mi primer intento estimó la tonalidad automáticamente y **falló** (confundía la tonalidad en canciones de I–IV). Por eso los **grados** (I, IV, V…) y los bucles solo se informan donde la colección trae la **tonalidad anotada** (Billboard y Robbie Williams); en USPop2002 y RWC-Pop solo se informan medidas **que no dependen de la tonalidad** (calidad del acorde, movimiento de la raíz, vocabulario).
+- Los símbolos de acorde son los de cada anotador; se agruparon por calidad.
+
+**Vocabulario armónico (acordes distintos por canción, mediana; % con 4 o menos):**
+| Colección | Acordes distintos | ≤ 4 acordes |
+|---|---|---|
+| Billboard (1958-1991) | 6 | 26,9 % |
+| USPop2002 | 7 | 20,5 % |
+| Robbie Williams | 8 | 8,1 % |
+| RWC-Pop (~2000) | **11** | **2,0 %** |
+La riqueza de vocabulario **crece** entre estas colecciones, pero **no es una serie temporal** (cambian anotadores y estilo).
+
+**Calidad de los acordes (% de los acordes):**
+| Calidad | Billboard | USPop2002 | Robbie Williams | RWC-Pop |
+|---|---|---|---|---|
+| Tríada mayor | 56,2 | 62,0 | **69,1** | 49,5 |
+| Tríada menor | 13,0 | 15,2 | **23,8** | 15,1 |
+| Séptima de dominante | 10,7 | 6,9 | 1,9 | 7,2 |
+| Menor séptima | 8,8 | 9,4 | 1,8 | **15,7** |
+| Mayor séptima | 3,0 | 2,9 | 1,4 | **6,9** |
+| Suspendido | 3,3 | 3,1 | 1,1 | 3,6 |
+| Disminuido | 0,4 | 0,3 | 0,4 | 1,5 |
+- **Las tríadas puras dominan en el pop-rock inglés** (69-93 % de los acordes en Robbie Williams: mayor más menor). **Las séptimas pesan mucho más en Billboard (22 %) y RWC-Pop (30 %)** que en Robbie Williams (5 %).
+
+**Movimiento de la raíz entre acordes distintos (semitonos hacia arriba, %):**
+| Salto | Billboard | USPop2002 | Robbie Williams | RWC-Pop |
+|---|---|---|---|---|
+| 5 (cuarta ascendente) | **28,5** | 26,5 | 22,9 | 26,8 |
+| 7 (quinta ascendente) | 21,7 | 19,1 | **23,7** | 13,9 |
+| 2 (segunda mayor ascendente) | 16,0 | 16,8 | 14,1 | 17,9 |
+| 10 (segunda mayor descendente) | 11,8 | 12,3 | 12,4 | 11,1 |
+| 9 (sexta mayor ascendente) | 5,5 | 5,7 | 6,3 | 5,7 |
+| 3 (tercera menor ascendente) | 4,4 | 4,4 | 7,2 | n/d |
+| 11 (segunda menor descendente) | 2,5 | 3,2 | n/d | **6,5** |
+- En las cuatro colecciones **cerca del 50 % de los cambios son por cuarta o quinta**, y **cerca del 28 % por segunda mayor**, igual que en el corpus de rock de `10` (§6.2). El patrón de **movimiento de la raíz es muy estable** entre estilos y décadas.
+- RWC-Pop tiene más **movimiento de segunda menor descendente** (6,5 % frente a 2,5-3,2 %): más cromatismo y acordes de paso.
+
+**Grados de los acordes, con tonalidad anotada (% de los acordes):**
+| Acorde | Billboard (1958-1991) | Robbie Williams (1997-2002) |
+|---|---|---|
+| I | 29,4 | 23,9 |
+| IV | 16,3 | 17,2 |
+| V | 14,8 | **9,6** |
+| ♭VII | 5,6 | **9,0** |
+| i | 7,7 | 7,1 |
+| vi | 4,5 | 4,8 |
+| ii | 3,9 | 4,8 |
+| ♭III | 2,3 | **5,4** |
+| ♭VI | 3,2 | 5,0 |
+- **El V pierde peso** (14,8 % → 9,6 %) y **crecen ♭VII y ♭III** (acordes de la sonoridad mixolidia y de blues). **El vi sigue en torno al 5 %** en ambas.
+
+**Bucles de cuatro acordes (% de canciones que contienen cada uno en cualquier rotación):**
+| Bucle | Billboard | Robbie Williams |
+|---|---|---|
+| I–IV–I–IV | **31,7** | **24,2** |
+| I–IV–V–IV | 23,4 | 11,3 |
+| I–vi–IV–V | 15,4 | 8,1 |
+| **I–V–vi–IV** | **6,2** | **6,5** |
+- **El bucle "I–V–vi–IV" que presentan las fuentes de divulgación como dominante del pop no lo es en ninguna de estas colecciones** (6 % de las canciones). Lo dominante sigue siendo la alternancia I–IV. Esto concuerda con los 200 análisis de `10`.
+
+**Acordes prestados (% de canciones que contienen el acorde):**
+| Acorde | Billboard | Robbie Williams |
+|---|---|---|
+| ♭VII | 41,9 | **77,4** |
+| ♭VI | 30,6 | **56,5** |
+| ♭III | 28,3 | **51,6** |
+| iv menor | 23,5 | **35,5** |
+- En Robbie Williams **los acordes prestados son mucho más comunes** que en Billboard: tres de cada cuatro canciones usan ♭VII.
+
+**Conclusiones para el programa [D]:**
+1. El **movimiento de la raíz** (cuartas y quintas ascendentes, segundas mayores) es **estable entre colecciones**: es un buen **a priori** para cualquier generador de progresiones.
+2. **El vocabulario armónico, el uso de séptimas y los acordes prestados varían mucho entre colecciones**: el programa debe tener **perfiles por estilo y época**, no una lista única, y los parámetros de "riqueza armónica" deben ser ajustables.
+3. **No asumir que el "I–V–vi–IV" domine el pop**: en estos datos aparece en ~6 % de las canciones.
+4. **No hay datos abiertos de pop posterior a 2002 ni de música latina, africana o asiática** fuera de RWC-Pop; esos perfiles hay que construirlos con anotaciones propias o licenciadas.
