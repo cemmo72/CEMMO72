@@ -211,6 +211,36 @@ Fuente: Wikipedia, leída en texto completo (con disputas señaladas); casi toda
 
 **Uso para el programa [D]:** una melodía creíble de pop-rock **no puede forzar que todas las notas sean notas del acorde** (en este corpus lo es el 62 %); conviene que el generador mantenga **~70 % de notas del acorde en el tiempo 1 y en el final de frase**, permita ~40 % de notas ajenas, y acepte **notas ajenas en tiempo** y notas "azules". Para otros géneros hay que medir de nuevo.
 
+### 6.6 Notas por sílaba y estructura de las letras (rock en inglés) [M]
+
+**Corpus:** (a) transcripciones con melismas marcados entre paréntesis (96 canciones; 27.590 sílabas); (b) letras de 80 canciones del mismo corpus (3.202 líneas; 19.120 palabras), tal como las recogieron los autores de internet, con la pronunciación del diccionario de Carnegie Mellon para contar sílabas y rimas. **Código y resultados:** `analisis_corpus/lyrics_melisma.py` y `analisis_corpus/lyrics_melisma_summary.json`. **No se reproduce ninguna letra;** solo se publican totales. **Límites:** 80 canciones de rock y pop de 1950-1990 en inglés; los saltos de línea de las letras son los de la transcripción de internet, no necesariamente los del autor; el diccionario toma la primera pronunciación y las palabras ausentes no entran en la rima; una rima por palabra final **idéntica** (repetir la palabra) se cuenta como relación de rima en los esquemas.
+
+**Notas por sílaba (melismas):**
+- **1,128 notas por sílaba** de media: el canto es **casi silábico**.
+- **El 8,4 % de las sílabas es melismática** (una sílaba sobre varias notas); aun así, **el 18,8 % de las notas** está dentro de un melisma.
+- Longitud del melisma: **2 notas 70,5 %**, 3 notas 18,4 %, 4 notas 6,3 %, 5 notas 2,7 %, 6 notas 0,8 %; media 2,53.
+
+**Longitud de línea:** mediana de **7 sílabas** (rango intercuartílico 5-9) y **6 palabras**. Distribución de sílabas por línea: 3 → 5,2 %; 4 → 8,2 %; 5 → 10,6 %; **6 → 14,9 %**; 7 → 13,2 %; 8 → 12,9 %; 9 → 10,1 %; 10 → 6,9 %; 11 → 5,7 %; 12 → 4,2 %. Es decir, **cerca del 51 % de las líneas tiene entre 6 y 8 sílabas.**
+
+**Estrofas:** mediana de **38 líneas por canción**. Por número de líneas: **4 líneas 31,0 %**, 6 líneas 12,2 %, 3 líneas 10,6 %, 5 líneas 7,9 %, 2 líneas 7,0 %, 8 líneas 6,7 %, 7 líneas 6,0 %.
+
+**Repetición y vocabulario:** la **mediana de líneas repetidas en la canción es del 41,3 %** (hay líneas idénticas a otras); la razón de líneas distintas sobre totales es 0,73; **la razón entre palabras distintas y palabras totales (TTR) es 0,386**, muy baja (mucha repetición de palabras).
+
+**Pronombres (% de todas las palabras):** **"yo" (I, me, my…) 8,2 %**; **"tú" (you…) 4,1 %**; nosotros 1,2 %; él/ella 1,2 %; ellos 0,5 %. **En el 62,5 % de las canciones el pronombre más frecuente es el de primera persona del singular** y en el 20,0 % el de segunda persona; en el 8,8 % el de tercera singular, en el 7,5 % el de "nosotros".
+
+**Rima final de línea:**
+- Entre **líneas adyacentes:** ninguna relación 64,2 %; **palabra final idéntica 15,1 %**; **rima perfecta 10,5 %**; asonante 9,0 %; consonante 1,2 %. Entre **líneas alternas:** ninguna 61,4 %; idéntica 17,0 %; asonante 10,8 %; perfecta 9,7 %; consonante 1,1 %.
+- **El 53,3 % de las líneas rima (o repite la palabra final) con otra línea de su estrofa.**
+- **Esquemas de las 185 estrofas de 4 líneas** (letra igual = misma rima o misma palabra): **ABCD 23,2 %** (sin rima), **ABCB 13,5 %**, **ABAB 11,4 %**, AABC 8,1 %, AAAA 8,1 %, **AABB 6,5 %**, ABCC 5,9 %, AABA 5,9 %, ABAC 5,9 %, AAAB 4,9 %.
+
+**Qué dice esto para componer [D]:**
+1. **La rima de final de verso en el rock inglés es mucho menos regular que lo que enseñan los manuales**: casi una cuarta parte de las estrofas de 4 líneas no rima y **ABCB** (rima solo la 2.ª y la 4.ª) supera a **AABB** (13,5 % frente a 6,5 %).
+2. **Repetir la palabra final** es casi tan frecuente (15 %) como una rima perfecta (10,5 %): es un recurso real, no una falta.
+3. Un generador debería producir **líneas de 5-9 sílabas** (con la mitad en 6-8), **cuatro líneas por estrofa en un tercio de los casos** y **bastante repetición literal (~40 % de las líneas)**.
+4. El **"yo"** domina las letras de esta muestra (~8 % de las palabras): conviene controlar el punto de vista (ver §3 de `10` y Pattison) y **no fijar la persona por defecto**.
+5. **Cerca de una nota por sílaba**: salvo canciones concretas, el texto y la melodía se escriben **sílaba a nota**; los melismas suelen ser de dos notas.
+6. Estas cifras valen **solo para este corpus en inglés**; en español, portugués, árabe, japonés, etc. la rima, la longitud y la repetición deben medirse con corpus propios.
+
 ---
 
 ## 7. Lo que sigue sin cubrir

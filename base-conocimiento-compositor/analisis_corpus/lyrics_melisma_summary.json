@@ -1,0 +1,96 @@
+{
+ "melismas": {
+  "canciones": 96,
+  "silabas": 27590,
+  "notas": 31125,
+  "notas_por_silaba": 1.128,
+  "silabas_melismaticas_%": 8.4,
+  "notas_en_melismas_%_de_las_notas": 18.8,
+  "notas_por_melisma_media": 2.53,
+  "longitud_melisma_%": {
+   "2": 70.5,
+   "3": 18.4,
+   "4": 6.3,
+   "5": 2.7,
+   "6": 0.8
+  }
+ },
+ "letras": {
+  "canciones": 80,
+  "lineas": 3202,
+  "palabras": 19120,
+  "lineas_por_cancion_mediana": 38.0,
+  "palabras_por_linea_mediana": 6.0,
+  "silabas_por_linea_mediana": 7.0,
+  "silabas_por_linea_p25_p75": [
+   5,
+   9
+  ],
+  "silabas_por_linea_%": {
+   "3": 5.2,
+   "4": 8.2,
+   "5": 10.6,
+   "6": 14.9,
+   "7": 13.2,
+   "8": 12.9,
+   "9": 10.1,
+   "10": 6.9,
+   "11": 5.7,
+   "12": 4.2
+  },
+  "estrofas_por_numero_de_lineas_%": {
+   "4": 31.0,
+   "6": 12.2,
+   "3": 10.6,
+   "5": 7.9,
+   "2": 7.0,
+   "8": 6.7,
+   "7": 6.0
+  },
+  "TTR_mediana(palabras_distintas/totales)": 0.386,
+  "lineas_repetidas_%_mediana": 41.3,
+  "lineas_distintas/lineas_mediana": 0.733,
+  "pronombres_%_de_las_palabras": {
+   "yo (I, me, my...)": 8.2,
+   "tú (you...)": 4.1,
+   "nosotros (we, us, our)": 1.2,
+   "él/ella (he, she...)": 1.2,
+   "ellos (they...)": 0.5
+  },
+  "pronombre_mas_frecuente_por_cancion_%": {
+   "yo (I, me, my...)": 62.5,
+   "tú (you...)": 20.0,
+   "él/ella (he, she...)": 8.8,
+   "nosotros (we, us, our)": 7.5,
+   "ellos (they...)": 1.2
+  },
+  "esquema_estrofas_de_4_lineas_%": {
+   "ABCD": 23.2,
+   "ABCB": 13.5,
+   "ABAB": 11.4,
+   "AABC": 8.1,
+   "AAAA": 8.1,
+   "AABB": 6.5,
+   "ABCC": 5.9,
+   "AABA": 5.9,
+   "ABAC": 5.9,
+   "AAAB": 4.9
+  },
+  "n_estrofas_4_lineas": 185,
+  "rima_final_entre_lineas_adyacentes_%": {
+   "ninguna": 64.2,
+   "idéntica": 15.1,
+   "perfecta": 10.5,
+   "asonante": 9.0,
+   "consonante": 1.2
+  },
+  "rima_final_entre_lineas_alternas_%": {
+   "ninguna": 61.4,
+   "idéntica": 17.0,
+   "asonante": 10.8,
+   "perfecta": 9.7,
+   "consonante": 1.1
+  },
+  "lineas_con_rima_perfecta_en_su_estrofa_%": 53.3
+ }
+}
