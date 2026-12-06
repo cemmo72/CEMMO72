@@ -134,3 +134,7 @@ Aviso general: muchas fuentes son materiales docentes, Wikipedia o recursos divu
 - Idiomas completos: **árabe** (canción, dialectos), **persa**, **hebreo**, **griego** (antiguo y moderno), **polaco**, **neerlandés**, **suajili**, **tagalo**, **bengalí**, **tamil/telugu**, **punjabi**, **sueco y nórdicos**, **finés y húngaro**, **catalán/gallego/euskera**, **quechua y lenguas indígenas americanas**, **maorí y lenguas del Pacífico**, **amhárico**, **zulú/xhosa**, **hausa**, **igbo/ewe**.
 - Para cada uno de los ya cubiertos: la rima en canción popular, la colocación del texto sobre la música, el diccionario y el G2P, y las listas de lugares comunes.
 - Tradiciones orales y géneros textuales: flamenco, trova, rap en distintas lenguas, canción épica, canto ritual.
+
+---
+
+Nota: la cobertura de los idiomas pendientes de esta sección 15 continúa en `06_mas_idiomas_y_cancion_popular.md`.
