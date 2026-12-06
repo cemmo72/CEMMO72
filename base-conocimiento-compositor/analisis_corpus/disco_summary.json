@@ -1,0 +1,106 @@
+{
+ "sonetos_con_14_versos": 4466,
+ "versos": 62524,
+ "versos_por_periodo": {
+  "15th-17th": [
+   1062,
+   14868
+  ],
+  "18th": [
+   321,
+   4494
+  ],
+  "19th": [
+   2889,
+   40446
+  ],
+  "20th": [
+   194,
+   2716
+  ]
+ },
+ "silabas_metricas_por_verso_%": {
+  "11": 88.1,
+  "14": 7.6,
+  "13": 1.2,
+  "12": 1.2,
+  "10": 0.8,
+  "8": 0.2
+ },
+ "versos_11_sílabas_%": 88.1,
+ "tipo_de_acentuacion_en_endecasilabos_%": {
+  "heroico (2-6-10)": 30.2,
+  "sáfico (4-8-10)": 25.4,
+  "melódico (3-6-10)": 25.2,
+  "con acento en 6.ª (otro)": 7.5,
+  "enfático (1-6-10)": 6.4,
+  "otro": 3.3,
+  "con acento en 4.ª (otro)": 2.0,
+  "sin acento en 10.ª": 0.1
+ },
+ "enjambement_%_de_los_versos": 20.4,
+ "cuartetos_%": {
+  "abbaabba": 83.6,
+  "abababab": 4.9,
+  "ababcdcd": 3.8,
+  "abbacddc": 1.1,
+  "aaaaaaaa": 0.6,
+  "ababbaba": 0.5
+ },
+ "tercetos_%": {
+  "cdcdcd": 36.9,
+  "cdecde": 27.9,
+  "ccdeed": 9.6,
+  "cdcede": 4.9,
+  "eefggf": 2.8,
+  "cdcdee": 2.7,
+  "cdedce": 1.3,
+  "ccdede": 0.9
+ },
+ "esquema_completo_%": {
+  "abbaabbacdcdcd": 35.7,
+  "abbaabbacdecde": 27.4,
+  "abbaabbaccdeed": 6.6,
+  "abbaabbacdcede": 4.5,
+  "abbaabbacdcdee": 2.6,
+  "ababababccdeed": 2.4
+ },
+ "por_periodo": {
+  "15th-17th": {
+   "sonetos": 1062,
+   "endecasilabos_%": 98.3,
+   "cuarteto_abba_abba_%": 93.1,
+   "cuarteto_abab_abab_%": 2.2,
+   "terceto_cdc_dcd_%": 26.0,
+   "terceto_cde_cde_%": 58.8,
+   "enjambement_%": 19.4
+  },
+  "18th": {
+   "sonetos": 321,
+   "endecasilabos_%": 98.7,
+   "cuarteto_abba_abba_%": 97.8,
+   "cuarteto_abab_abab_%": 0.6,
+   "terceto_cdc_dcd_%": 55.1,
+   "terceto_cde_cde_%": 38.0,
+   "enjambement_%": 23.2
+  },
+  "19th": {
+   "sonetos": 2889,
+   "endecasilabos_%": 85.1,
+   "cuarteto_abba_abba_%": 81.8,
+   "cuarteto_abab_abab_%": 5.6,
+   "terceto_cdc_dcd_%": 40.6,
+   "terceto_cde_cde_%": 17.1,
+   "enjambement_%": 20.7
+  },
+  "20th": {
+   "sonetos": 194,
+   "endecasilabos_%": 60.2,
+   "cuarteto_abba_abba_%": 34.0,
+   "cuarteto_abab_abab_%": 16.0,
+   "terceto_cdc_dcd_%": 10.3,
+   "terceto_cde_cde_%": 4.6,
+   "enjambement_%": 18.0
+  }
+ }
+}
