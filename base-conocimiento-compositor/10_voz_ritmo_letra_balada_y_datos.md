@@ -110,6 +110,28 @@ Fuente: Wikipedia, leída en texto completo (con disputas señaladas); casi toda
 
 **Uso para el programa [D]:** estas distribuciones son **a priori** razonables para generar melodías cantables (sobre todo la mezcla de intervalos, la compensación tras saltos, el ámbito de una octava y la alta presencia de tónica-tercera-quinta), pero hay que **medir el mismo conjunto de variables sobre un corpus de canciones pop con licencia de análisis, por idioma y época**, antes de fijar umbrales de calidad.
 
+### 6.2 Armonía de pop-rock medida: 200 canciones (Rock Corpus, De Clercq y Temperley) [M]
+
+**Corpus:** *Rock Corpus* (de Clercq y Temperley; portal público rockcorpus.midside.com): 200 canciones de la lista de Rolling Stone de las 500 mejores (1950-1990) con análisis armónico en números romanos hecho **por dos analistas por separado** (DT y TdC) y archivos de acordes con su momento de inicio en compases. Se analizaron 194 y 195 canciones (las demás no tenían suficientes acordes). **Código y resultados:** `analisis_corpus/harmony.py` y `analisis_corpus/harmony_summary.json`. Referencia académica: De Clercq y Temperley (2011), *Popular Music* 30(1). **Límites:** es rock y pop de 1950-1990 de EE. UU. y Reino Unido; no incluye pop actual ni música latina; la lista tiene sesgo de canon; no conseguí la lista con años, así que **no hay comparación por décadas**.
+
+**Los dos analistas coinciden casi al detalle** (diferencias de 1-2 puntos), lo que da confianza en las medidas.
+
+**Frecuencia de acordes** (% de los acordes; DT / TdC): **I 25,5 / 24,9**, **IV 21,0 / 21,1**, **V 15,3 / 15,7**, i 7,7 / 8,2, **♭VII 7,7 / 7,0**, **vi 5,8 / 5,7**, ii 4,3 / 3,7, ♭VI 3,7 / 3,5, ♭III 2,1 / 2,3, iii 1,8 / 1,6, v 1,5 / 1,7, iv 1,3 / 2,0. **I, IV y V suman ~62 %.** Acorde de menor ausente de la tonalidad mayor: el **vi** pesa solo ~6 % en este corpus (muy por debajo de su peso en el pop posterior a 2000, que no está medido aquí).
+
+**Vocabulario:** mediana de **5 acordes distintos por canción**; **45-48 % usan 4 o menos** y **76-77 % usan 6 o menos**. Solo ~9-10 % del tiempo armónico cae en acordes con raíz no diatónica (♭II, ♭III, ♯IV, ♭VI, ♭VII).
+
+**Acordes "prestados" (porcentaje de canciones que los contienen):** **♭VII 36,6 / 36,9 %**, **♭VI 20,6 / 19,5 %**, **♭III 19,1 / 18,5 %**, **iv menor 10,8 / 11,3 %**, ♭II 4,1 / 5,1 %.
+
+**Movimiento de la raíz entre acordes distintos** (semitonos hacia arriba, % de los movimientos; DT / TdC): **cuarta ascendente (5) 27,5 / 28,4 %** (equivale a quinta descendente: V→I, I→IV), **quinta ascendente (7) 23,5 / 24,6 %**, **segunda mayor ascendente (2) 15,7 / 15,2 %** (por ejemplo ♭VII→I), **segunda mayor descendente (10) 14,0 / 12,8 %** (I→♭VII, IV→♭III…), tercera menor (3) ~4,4 %, sexta mayor ascendente (9) ~4,8 %, trítono 0,2 %. Es decir, **más de la mitad de los cambios son por cuarta o quinta** y casi otro tercio por segunda mayor.
+
+**Pares de acordes más comunes** (% de los cambios; DT): IV→I 11,9 %, I→IV 10,8 %, V→I 7,9 %, I→V 5,5 %, IV→V 5,1 %, V→IV 2,9 %, I→♭VII 2,9 %, I→vi 2,8 %, ♭VII→I 2,2 %.
+
+**Tres acordes más frecuentes** (apariciones; canciones que los contienen, DT): **I–IV–I (1.221; 103)**, IV–I–IV (959; 77), **V–I–IV (740; 90)**, IV–V–I (611; 65), IV–I–V (583; 72), I–V–I (498; 63), I–IV–V (493; 44). **Cuatro acordes** más frecuentes: IV–I–IV–I (756; 66), I–IV–I–IV (744; 59), IV–V–I–IV (402; 43), I–IV–V–I (360; 33), V–I–IV–I (353; 69), I–♭VII–I–♭VII (261; 9 canciones).
+
+**Ritmo armónico (duración de cada acorde, en compases):** **mediana de 1 compás**; **37-40 % de los acordes dura un compás** y **36 %, medio compás**; 11 % dura dos; 5-6,5 % dura un cuarto de compás. **No hay patrón de "I–V–vi–IV" dominante en este corpus de 1950-1990**: IV–I–IV–I e I–IV–I–IV aparecen en 59-69 canciones y la progresión I–♭VII–I–♭VII, en solo 9.
+
+**Contraste con lo leído:** la cifra de Hooktheory (tras I, V es el acorde siguiente el 31 %) no es comparable (otra muestra y otra definición). Los esquemas "de cuatro acordes" I–V–vi–IV del Open Music Theory (§3 de `09`) describen el pop posterior; este corpus muestra lo que dominó antes: **I–IV–V más ♭VII**. **Conclusión de diseño [D]:** el programa debe tener **perfiles de armonía por época y estilo medidos**, no una única lista de "progresiones pop".
+
 ---
 
 ## 7. Lo que sigue sin cubrir
