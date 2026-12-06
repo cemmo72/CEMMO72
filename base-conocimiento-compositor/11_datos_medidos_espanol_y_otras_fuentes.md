@@ -110,3 +110,15 @@ La riqueza de vocabulario **crece** entre estas colecciones, pero **no es una se
 2. **El vocabulario armónico, el uso de séptimas y los acordes prestados varían mucho entre colecciones**: el programa debe tener **perfiles por estilo y época**, no una lista única, y los parámetros de "riqueza armónica" deben ser ajustables.
 3. **No asumir que el "I–V–vi–IV" domine el pop**: en estos datos aparece en ~6 % de las canciones.
 4. **No hay datos abiertos de pop posterior a 2002 ni de música latina, africana o asiática** fuera de RWC-Pop; esos perfiles hay que construirlos con anotaciones propias o licenciadas.
+
+---
+
+## 3. Partituras de canciones populares de estándar (Wikifonia, ChoCo) [M]
+
+**Corpus:** 6.056 partituras de canciones (hojas de acordes) de la colección **Wikifonia** incluida en ChoCo (estándares y canciones populares, sobre todo de la primera mitad y mediados del siglo XX; **sin fecha por pieza**). **Código y resultados:** `analisis_corpus/wikifonia_stats.py` y `analisis_corpus/wikifonia_summary.json`. **Límites:** no hay año ni género por pieza; **el modo (mayor/menor) viene casi 100 % mayor por conversión y se descarta**; se descartó la colección *Band-in-a-Box* (ChoCo) porque la conversión elimina casi todas las séptimas de dominante (0,2 %), lo que indica pérdida de información.
+
+- **Compás:** **4/4 el 68,8 %**, 3/4 el 12,8 %, **2/2 el 12,3 %**, 2/4 el 2,6 %, 6/8 el 2,5 %, 12/8 el 0,5 %.
+- **Vocabulario:** mediana de **10 acordes distintos** por pieza y **50 acordes** por pieza (frente a 5-6 distintos en el rock de 1950-1990).
+- **Calidad de los acordes:** tríada mayor 43,9 %; **séptima de dominante 25,5 %**; tríada menor 12,6 %; menor séptima 10,4 %; mayor séptima 3,3 %; disminuido 3,0 %; suspendido 0,8 %; aumentado 0,5 %. **Una cuarta parte de los acordes son séptimas de dominante**, frente al 7-11 % de rock y pop de §2.
+- **Movimiento de la raíz entre acordes distintos:** **cuarta ascendente (5) 42,6 %**; quinta ascendente (7) 17,5 %; segunda mayor ascendente (2) 10,0 %; sexta mayor ascendente (9) 6,2 %; segunda mayor descendente (10) 5,7 %; segunda menor descendente (11) 4,0 %. **El círculo de quintas domina en este repertorio** (43 % de cuartas ascendentes frente a ~28 % en rock y pop), de modo que **el movimiento de raíz sí cambia entre repertorios**: hay un perfil de "estándar de jazz y canción popular" y otro de "rock".
+- **Uso para el programa [D]:** el generador de armonía no puede tener un único modelo de movimiento de raíz; necesita **perfiles por repertorio** (rock: ~28 % de cuartas ascendentes y ~16 % de segundas mayores; estándar: ~43 % y ~10 %).
