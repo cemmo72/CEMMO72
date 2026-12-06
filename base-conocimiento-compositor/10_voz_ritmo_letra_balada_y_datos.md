@@ -168,6 +168,37 @@ Fuente: Wikipedia, leída en texto completo (con disputas señaladas); casi toda
 4. Más de la mitad de las sílabas acentuadas **no están en tiempo 1 ni en tiempo 3**: la prosodia se cuida en la melodía, no solo en el compás.
 5. **Umbrales iniciales para un comprobador [D]**, a calibrar por idioma y estilo: señalar como sospechosa una línea donde una sílaba átona recibe un tiempo 1 o 3 *y* una nota larga; o una acentuada va en Y1/Y3 con una nota corta. Estas cifras sirven solo para **inglés de rock y pop 1950-1990**.
 
+### 6.4 Melodías vocales de pop-rock medidas: 194 canciones, 59.591 notas (Rock Corpus) [M]
+
+**Corpus:** transcripciones de la melodía vocal en grados de escala con el momento de inicio de cada nota (solo inicios; la duración se infiere de la nota siguiente), hechas a oído por De Clercq y Temperley, cada uno la mitad de las canciones. **Código y resultados:** `analisis_corpus/melody_rock.py` y `analisis_corpus/melody_rock_summary.json`. **Límites:** rock y pop de 1950-1990 en inglés; la posición en el compás viene redondeada a dos decimales y se cuadra en una rejilla de 16 posiciones (distorsiona las canciones en 6/8 y 12/8); una frase se define como una secuencia de notas sin silencio mayor de medio compás (definición mía, no del corpus).
+
+**Comparación con las melodías populares tradicionales (§6.1):**
+| Medida | Pop-rock (vocal) | Canciones populares |
+|---|---|---|
+| Nota repetida | **31,4 %** | 19,2 % |
+| Grado conjunto (1-2 st) | 41,7 % | 47,4 % |
+| Tercera (3-4 st) | 18,2 % | 19,9 % |
+| Cuarta a quinta (5-7 st) | 6,7 % | 10,1 % |
+| Salto 8-12 st | 1,8 % | 3,2 % |
+| Intervalos ascendentes (de los que se mueven) | 43,6 % | 46,3 % |
+| Ámbito mediano | **17 semitonos** | 13 semitonos |
+| Ámbito dentro de una octava | **16,0 %** | 46,6 % |
+- La melodía de pop-rock es **más "hablada"** (casi un tercio de notas repetidas) y tiene **más ámbito** (mediana de una cuarta por encima de la octava; el 63 % cabe en una duodécima).
+- **Registro habitual de la voz:** nota más grave mediana, MIDI 52 (Mi3); nota más aguda mediana, MIDI 69,5 (entre La4 y Si♭4). Mezcla voces masculinas y femeninas, sin separar.
+
+**Tras un intervalo:** después de un paso por grado, **la dirección cambia el 41,4 %**, sigue el 38,4 % y se repite nota el 20,2 %. Después de un salto de ≥ 5 semitonos, **cambia de dirección el 56,6 %**, se repite nota el 28,7 % y solo sigue en la misma dirección el 14,7 %. Es decir, también en pop-rock **se compensa el salto**, como en las canciones tradicionales.
+
+**Frases (≥ 4 notas; 4.729 frases):** mediana de **8 notas** y **1,25 compases** (rango intercuartílico 0,83-2,26 compases). **La nota más aguda de la frase** cae en el **interior** (54,2 %), en la **primera nota** (33,9 %) o en la **última** (11,9 %). **La segunda mitad de la frase es más grave que la primera en el 59,1 %** de las frases (tendencia descendente).
+- **Última nota de la frase (grado sobre la tónica):** tónica **38,4 %**, quinta (7 st) 15,7 %, tercera mayor (4 st) 11,8 %, sexta (9 st) 10,6 %, segunda (2 st) 9,6 %, tercera menor (3 st) 4,9 %. **Primera nota de la frase:** tónica 26,3 %, quinta 16,9 %, tercera 16,5 %, sexta 8,8 %.
+- **Notas de la escala (% de todas las notas):** tónica **26,5 %**, quinta 15,3 %, tercera mayor 12,7 %, segunda 12,6 %, cuarta 8,4 %, sexta 8,6 %, tercera menor 7,9 %, séptima menor 4,5 %, séptima mayor 2,3 %.
+
+**Ritmo (rejilla de 16 posiciones por compás, 4/4 asumido):**
+- Inicios de nota en **los cuatro tiempos: 42,3 %** (posición 1: 12,1 %; tiempos 2-4: 10,0-10,2 % cada uno); en **el "y" de cada tiempo (corcheas débiles): 35,7 %**; en **posiciones de semicorchea: 22,1 %**.
+- Intervalo entre notas sucesivas (en semicorcheas): **2 (corchea) 41,9 %**, **1 (semicorchea) 20,6 %**, **4 (negra) 19,2 %**, 3 (corchea con puntillo) 8,2 %, 6 (negra con puntillo) 3,9 %, 8 (blanca) 3,1 %.
+- Es decir, la mayoría de la melodía se mueve en **corcheas**, con negras y semicorcheas como segundo plano.
+
+**Uso para el programa [D]:** estas distribuciones sirven como **a priori** de un generador de melodías vocales de pop-rock en inglés (mezcla de intervalos con mucho de nota repetida, ámbito de ~una duodécima, finales de frase sobre tónica/quinta/tercera, compensación tras saltos, ritmo de corcheas). **Para otros estilos e idiomas hay que medir con corpus propios.**
+
 ---
 
 ## 7. Lo que sigue sin cubrir
