@@ -88,12 +88,34 @@ Etiquetas: **[M]** medido por mí (código en `analisis_corpus/`) · **[D]** dis
 - **Pronombres:** "yo" ocupa entre el 5,9 % (metal) y el 8,9 % (pop) de las palabras y "tú" entre el 3,1 % (folk) y el 5,9 % (pop y R&B); **el pop y el R&B hablan más con "tú"**.
 - **Uso [D]:** un generador de letras en inglés debe **ajustarse al género**: el hip hop pide línea larga y poca repetición; el pop, repetición alta y frases cortas.
 
+## 5b. Pantun malayo (3.152 pantun) [M]
+
+**Corpus:** tres conjuntos abiertos de pantun en malayo e indonesio (`maercaestro/pantun`, 2.998; `antonheryanto/pantun`, 100; `LorthGyu/indonesian-pantun`, 54 con etiqueta propia). **Código:** `analisis_corpus/misc_poetry.py` (sílabas contando grupos de vocales con los diptongos *ai, au, oi* como una sílaba; rima por **última sílaba** y por las dos últimas letras). **Límites:** el conteo silábico es aproximado; los pantun son textos escritos recopilados de internet.
+
+- **Verso:** mediana de **10 sílabas** (rango intercuartílico 9-11); el **87,8 %** de los versos tiene entre **8 y 12 sílabas** (5 sílabas: 1,9 %; 8: 6,3 %; 9: 22,5 %; **10: 37,4 %**; 11: 14,7 %; 12: 6,9 %).
+- **Rima:** el esquema **abab** (rimas cruzadas entre versos 1-3 y 2-4) aparece en el **71,9 %** de los 2.998 pantun (por última sílaba; **67,6 %** por las dos últimas letras); **aaaa 11,4 %**; sin rima (abcd) 5,9 %; abcb 2,0 %. En los otros dos conjuntos el abab llega al **93 %** y **98 %** (53 de 54 etiquetados).
+- **Estructura:** 4 versos (53 de 54 etiquetados; 100 % de los usados en los otros).
+- **Uso para componer [D]:** la forma **cuarteto abab de 8-12 sílabas (la mayoría de 9-11)** se confirma con datos; el generador de pantun debe fijar **4 versos, rima cruzada y 10 sílabas de moda**, y puede variar la parte *sampiran* (versos 1-2, imagen) frente a *isi* (versos 3-4, significado), cuya relación semántica **no se midió**.
+
+## 5c. Gacela urdu y persa [M]
+
+**Corpus:** 9.733 gacelas urdu de Rekhta en texto romanizado (`Pranjalya/ghazals-nazms-shers-rekhta`) y 495 gacelas de Hafez con anotación por *beyt* (`taless474/hafez-ghazals-beyt-level-semantic-annotations`). **Código:** `analisis_corpus/misc_poetry.py`. **Límites:** la detección del *radif* usa texto romanizado y un umbral del 80 % de las segundas líneas; se analizaron 9.167 gacelas con al menos 4 líneas.
+
+- **Longitud:** **Hafez: mediana de 8 *beyts*** (rango intercuartílico 7-9; mínimo 5, máximo 25). **Rekhta: mediana de 7** (rango 5-8); **95,3 % con 5 o más** *beyts*; 53,0 % con 7 o más. Es decir, **la convención de "mínimo 5 *beyts*" se cumple en el 95 %**.
+- **Radif (estribillo):** el **96,6 %** de las gacelas tiene radif (el 80 % o más de las segundas líneas acaban en las mismas palabras). Longitud del radif: **1 palabra 34,2 %, 2 palabras 42,0 %, 3 o más 23,8 %**.
+- **Matla (primer *beyt*):** en el **98,5 %** de las gacelas con radif, **las dos líneas del primer *beyt* acaban con el mismo radif**, como dice el manual (en el resto de *beyts* solo la segunda línea).
+- **Uso para componer [D]:** una gacela se genera con **7-8 *beyts*, radif de 1-2 palabras, *matla* con radif en las dos líneas y rima (*qafiya*) justo antes del radif en cada segunda línea**.
+
+## 5d. Letras de cine telugu (708 canciones) [M]
+`Akashpalli/Telugu_songs_lyrics`, letra romanizada. Mediana de **42 líneas** por canción y **3 palabras por línea** (rango 3-4): **líneas cortas**; el **42,6 %** de las líneas se repite. **La rima no se midió** (la transcripción romanizada no sirve para ello).
+
 ## 6. Datos descartados [X]
 - **Hindi y cingalés:** en ambos mi medida de rima por **últimas letras** no es válida (los signos vocálicos combinados de las escrituras indias no se cuentan como letras y la medida da 0-1 %); además no traen separación de estrofas. No se publican resultados de rima. El conjunto cingalés (1.474 canciones) tiene mediana de 13 líneas y 9 palabras por línea; el hindi/urdu ("poesía", 1.314 textos), 14 líneas y 13 palabras por línea; ninguno es fiable para más.
 - **Turco** (35.187 canciones): las letras están en **una sola línea**, sin saltos, así que no se pueden medir líneas ni rima.
 - **Árabe MetRec y *Arabic-Poetry-Scansion*:** conjuntos **balanceados a propósito** por metro (unos 4.200 versos por metro); no sirven para estimar frecuencias reales de cada metro.
 - **Ruso (Genius, 541 MB), hebreo, indonesio, birmano, tibetano:** o demasiado grandes, o letras generadas por modelos, o muy pequeños. **Sin medir.**
-- **Japonés, coreano, portugués, italiano, francés (salvo rap), alemán, suajili, polaco, catalán, gallego, euskera:** **no se halló un conjunto abierto de letras o poesía con métrica descargable** en esta pasada.
+- **Italiano:** el conjunto de poemas de Wikisource (17.969) viene **sin saltos de verso** (cada poema en una sola línea) y no sirve para medir versos; mi método de conteo de sílabas se validó con *La Divina Commedia* (el **70,3 % de los versos sale con 11 sílabas**), pero no se midió poesía italiana más amplia.
+- **Japonés, coreano, portugués, francés (salvo rap), alemán, suajili, polaco, catalán, gallego, euskera:** **no se halló un conjunto abierto de letras o poesía con métrica descargable** en esta pasada.
 
 ## 7. Lo que sigue sin cubrir
 1. **Letras de pop actual en español, portugués, coreano, japonés, hindi, turco y suajili** con estructura de línea y estrofa verificada.
