@@ -36,7 +36,7 @@ Todos son **a priori** que el programa debe poder **sustituir por perfiles medid
 | Frase mediana | 8 notas, 1,25 compases | `10` §6.4 |
 | Final de frase en tónica / quinta / 3.ª mayor | 38,4 / 15,7 / 11,8 % | `10` §6.4 |
 | Notas del acorde (total / tiempo 1 / final de frase) | 61,6 / 69,2 / 73,2 % | `10` §6.5 |
-| Notas por sílaba | 1,13 (el 8,4 % de las sílabas es melismática) | `10` §6.6 |
+| Notas por sílaba | inglés 1,13 (8,4 % de sílabas melismáticas); canciones infantiles: **coreano 1,00**, inglés 1,03 | `10` §6.6, `12` §5e |
 | Ritmo: inicios en tiempo / "y" / semicorchea | 42 / 36 / 22 % | `10` §6.4 |
 
 ### 2.2 Armonía
@@ -107,11 +107,12 @@ Las sílabas acentuadas son más largas (46 % ≥ una negra frente al 24 %) y m�
 | Persa, urdu | sí | metros (118.802 poemas) y gacelas | — |
 | Malayo/indonesio | sí | pantun (3.152) | aproximada |
 | Telugu, cingalés, hindi, turco | parcial | longitud de línea o nada | — |
-| Japonés, coreano, portugués, francés, alemán, italiano, ruso, suajili y el resto | solo reglas (fuentes) | **sin datos abiertos de canciones** | — |
+| Coreano | solo reglas (fuentes) | **solo canciones infantiles (CSD, 50): 1,00 nota por sílaba** | — |
+| Japonés, portugués, francés, alemán, italiano, ruso, suajili y el resto | solo reglas (fuentes) | **sin datos abiertos de canciones** | — |
 
 ## 6. Lo que falta de verdad
 1. **Pop actual (posterior a 2002) y géneros latinos, africanos y asiáticos** con anotaciones abiertas (acordes, melodía, letra alineada).
-2. **Sílabas por nota** fuera del inglés y del coreano infantil.
+2. **Sílabas por nota** fuera del inglés y del coreano infantil (español, portugués, japonés, árabe, hindi…).
 3. **Herramientas validadas** de sílabas y rima para casi todos los idiomas.
 4. **Libros primarios** (Webb, Perricone, Davis, Blume) y artículos de BMI.
 5. **Sonido y producción** como identidad de la canción.

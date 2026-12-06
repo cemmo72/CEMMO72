@@ -1,0 +1,80 @@
+{
+ "korean": {
+  "canciones (versión \"a\")": 50,
+  "notas": 7908,
+  "sílabas de la letra": 7908,
+  "notas_por_sílaba": 1.0,
+  "canciones_con_>1,1_notas_por_sílaba_%": 0.0,
+  "notas_por_sílaba_por_canción_mediana": 1.0,
+  "tempo_bpm_mediana": 120.0,
+  "tempo_p25_p75": [
+   107.0,
+   120.0
+  ],
+  "tempo_min_max": [
+   65.0,
+   130.0
+  ],
+  "compás_%": {
+   "4/4": 100.0
+  },
+  "ámbito_mediano_semitonos": 13.5,
+  "ámbito_<=octava_%": 48.0,
+  "intervalos_%": {
+   "grado (1-2)": 44.9,
+   "repetida": 27.8,
+   "tercera (3-4)": 16.2,
+   "4ª-5ª (5-7)": 8.8,
+   "salto ≥8": 2.3
+  },
+  "duración_de_nota_%_pulsos": {
+   "1/2 pulso (corchea)": 49.1,
+   "1 pulso (negra)": 26.7,
+   "≤ 1/4 de pulso (semicorchea)": 14.3,
+   "1,5 pulsos": 3.8,
+   "2 pulsos (blanca)": 3.5,
+   "≥ 3 pulsos": 2.5
+  },
+  "pausas_>1/4_pulso_%_de_los_pares": 19.9
+ },
+ "english": {
+  "canciones (versión \"a\")": 50,
+  "notas": 7220,
+  "sílabas de la letra": 7031,
+  "notas_por_sílaba": 1.027,
+  "canciones_con_>1,1_notas_por_sílaba_%": 12.0,
+  "notas_por_sílaba_por_canción_mediana": 1.0,
+  "tempo_bpm_mediana": 98.5,
+  "tempo_p25_p75": [
+   85.0,
+   115.0
+  ],
+  "tempo_min_max": [
+   65.0,
+   140.0
+  ],
+  "compás_%": {
+   "4/4": 88.0,
+   "3/4": 10.0,
+   "6/8": 2.0
+  },
+  "ámbito_mediano_semitonos": 12.0,
+  "ámbito_<=octava_%": 66.0,
+  "intervalos_%": {
+   "grado (1-2)": 42.4,
+   "repetida": 27.0,
+   "tercera (3-4)": 18.0,
+   "4ª-5ª (5-7)": 10.4,
+   "salto ≥8": 2.1
+  },
+  "duración_de_nota_%_pulsos": {
+   "1/2 pulso (corchea)": 42.1,
+   "≤ 1/4 de pulso (semicorchea)": 24.9,
+   "1 pulso (negra)": 24.8,
+   "1,5 pulsos": 4.1,
+   "2 pulsos (blanca)": 2.5,
+   "≥ 3 pulsos": 1.6
+  },
+  "pausas_>1/4_pulso_%_de_los_pares": 21.7
+ }
+}

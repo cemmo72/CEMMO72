@@ -109,6 +109,29 @@ Etiquetas: **[M]** medido por mí (código en `analisis_corpus/`) · **[D]** dis
 ## 5d. Letras de cine telugu (708 canciones) [M]
 `Akashpalli/Telugu_songs_lyrics`, letra romanizada. Mediana de **42 líneas** por canción y **3 palabras por línea** (rango 3-4): **líneas cortas**; el **42,6 %** de las líneas se repite. **La rima no se midió** (la transcripción romanizada no sirve para ello).
 
+## 5e. Canciones infantiles en coreano y en inglés: sílaba por nota (100 canciones) [M]
+
+**Corpus:** *Children's Song Dataset* (CSD, Zenodo; licencia CC BY-NC-SA 4.0): 50 canciones infantiles tradicionales en **coreano** y 50 en **inglés**, cantadas por una cantante profesional, con cada nota anotada (inicio, fin, altura y sílaba cantada); se analizó solo la versión original de cada canción ("a", sin la transpuesta). **Código y resultados:** `analisis_corpus/csd_stats.py` y `analisis_corpus/csd_summary.json`. **Límites:** son **canciones infantiles tradicionales** (no pop), una sola cantante, 50 canciones por idioma; el conteo de sílabas del inglés usa el diccionario de pronunciación y el del coreano cuenta sílabas hangul.
+
+| Medida | Coreano | Inglés |
+|---|---|---|
+| Notas | 7.908 | 7.220 |
+| Sílabas de la letra | 7.908 | 7.031 |
+| **Notas por sílaba** | **1,000** | **1,027** |
+| Canciones con más de 1,1 notas por sílaba | **0 %** | 12 % |
+| Tempo mediano (BPM; rango intercuartílico; mín-máx) | 120 (107-120; 65-130) | 98,5 (85-115; 65-140) |
+| Compás | 4/4 el 100 % | 4/4 el 88 %, 3/4 el 10 %, 6/8 el 2 % |
+| Ámbito mediano (semitonos) | 13,5 | 12 |
+| Ámbito dentro de una octava | 48 % | 66 % |
+| Intervalos: repetida / grado / tercera / 4ª-5ª / ≥8 st | 27,8 / 44,9 / 16,2 / 8,8 / 2,3 % | 27,0 / 42,4 / 18,0 / 10,4 / 2,1 % |
+| Duración de nota: semicorchea o menos / corchea / negra / blanca / ≥3 pulsos | 14,3 / 49,1 / 26,7 / 3,5 / 2,5 % | 24,9 / 42,1 / 24,8 / 2,5 / 1,6 % |
+| Pausas de más de 1/4 de pulso entre notas | 19,9 % | 21,7 % |
+
+- **El coreano de estas canciones es estrictamente silábico: una nota por sílaba en las 50 canciones.** El inglés también es casi silábico (1,027), con melismas solo en el 12 % de las canciones.
+- **Los intervalos coinciden con las otras medidas:** el 27-28 % de las notas se repite, el 42-45 % se mueve por grado y menos del 3 % salta una sexta o más. Es un patrón **común a canciones infantiles en dos idiomas y a las melodías de pop-rock** (`10` §6.4), lo que sugiere que es una propiedad de lo cantable.
+- **Ritmo:** casi la mitad de las notas son corcheas (media pulso) y un cuarto son negras.
+- **Uso para componer [D]:** una canción infantil o sencilla en **coreano** debe poner **una nota por sílaba**; en **inglés**, casi todas. El tempo habitual de estos repertorios es **100-120 BPM**.
+
 ## 6. Datos descartados [X]
 - **Hindi y cingalés:** en ambos mi medida de rima por **últimas letras** no es válida (los signos vocálicos combinados de las escrituras indias no se cuentan como letras y la medida da 0-1 %); además no traen separación de estrofas. No se publican resultados de rima. El conjunto cingalés (1.474 canciones) tiene mediana de 13 líneas y 9 palabras por línea; el hindi/urdu ("poesía", 1.314 textos), 14 líneas y 13 palabras por línea; ninguno es fiable para más.
 - **Turco** (35.187 canciones): las letras están en **una sola línea**, sin saltos, así que no se pueden medir líneas ni rima.
@@ -119,7 +142,7 @@ Etiquetas: **[M]** medido por mí (código en `analisis_corpus/`) · **[D]** dis
 
 ## 7. Lo que sigue sin cubrir
 1. **Letras de pop actual en español, portugués, coreano, japonés, hindi, turco y suajili** con estructura de línea y estrofa verificada.
-2. **Sílabas por nota en español, portugués y otros idiomas:** el único corpus alineado hallado es de coreano e inglés infantil (CSD, 1,85 GB, sin descargar).
+2. **Sílabas por nota en español, portugués, japonés y otros idiomas:** el único corpus alineado hallado es de coreano e inglés infantil (CSD, medido en §5e).
 3. **Medida de rima por grupos fonéticos** para chino (*yunmu*), japonés, coreano, hindi y turco.
 4. **Música:** acordes y melodías de géneros latinos, asiáticos, árabes y africanos.
 5. **Prueba ciega con compositores profesionales.**
