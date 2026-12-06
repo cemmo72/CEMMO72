@@ -132,6 +132,42 @@ Fuente: Wikipedia, leída en texto completo (con disputas señaladas); casi toda
 
 **Contraste con lo leído:** la cifra de Hooktheory (tras I, V es el acorde siguiente el 31 %) no es comparable (otra muestra y otra definición). Los esquemas "de cuatro acordes" I–V–vi–IV del Open Music Theory (§3 de `09`) describen el pop posterior; este corpus muestra lo que dominó antes: **I–IV–V más ♭VII**. **Conclusión de diseño [D]:** el programa debe tener **perfiles de armonía por época y estilo medidos**, no una única lista de "progresiones pop".
 
+### 6.3 Prosodia real del inglés cantado: acento frente a tiempo del compás (80 canciones, 22.024 sílabas) [M]
+
+**Corpus:** archivos de acentos del *Rock Corpus* (De Clercq y Temperley): por cada sílaba, su posición en el compás, su altura, su acento (diccionario de pronunciación de la Universidad Carnegie Mellon: 0 átona, 1 acento primario, 2 secundario; las palabras funcionales de una sílaba se tratan como átonas) y su palabra. Solo canciones en 4/4 o con 2/4 ocasional. **Código y resultados:** `analisis_corpus/prosody.py` y `analisis_corpus/prosody_summary.json` (no se reproduce ninguna letra). **Límites:** son 80 canciones de rock y pop de 1950-1990 en **inglés**; el acento viene de un diccionario, no de la interpretación; **no sirve para otros idiomas**, que necesitan su propio estudio.
+
+**Notación:** T1-T4 = los cuatro tiempos; Y1-Y4 = el "y" (contratiempo) posterior a cada tiempo; "otro" = posiciones de semicorchea.
+
+**Cuántas sílabas hay en cada posición** (% de las sílabas): T1 12,0 %; T2 10,5 %; T3 9,5 %; T4 10,7 %; Y1 9,0 %; Y2 10,6 %; Y3 9,1 %; Y4 12,3 %; otro 16,2 %. Es decir, **la mitad de las sílabas caen en contratiempo o en subdivisiones menores**.
+
+**Tasa de sílabas con acento primario según la posición:**
+| Posición | % acentuadas | % átonas |
+|---|---|---|
+| **T1** | **79,1** | 19,7 |
+| **T3** | **73,8** | 25,0 |
+| Y4 | 48,2 | 51,0 |
+| Y2 | 42,3 | 55,4 |
+| T2 | 41,6 | 56,1 |
+| T4 | 36,1 | 60,8 |
+| Y1 | 28,7 | 69,0 |
+| Y3 | 22,4 | 75,9 |
+(Línea de base: el 45,4 % de todas las sílabas tiene acento primario.)
+
+**Dónde cae cada tipo de sílaba:**
+- **Acentuadas (primarias):** T1 20,8 %; T3 15,4 %; Y4 13,1 %; otro 12,5 %; Y2 9,9 %; T2 9,6 %; T4 8,5 %; Y1 5,7 %; Y3 4,5 %. **Solo el 36,3 % cae en los tiempos 1 o 3; el 54,4 % cae en alguno de los cuatro tiempos.**
+- **Átonas:** otro 19,3 %; Y3 13,2 %; T4 12,4 %; Y4 11,9 %; Y1 11,8 %; T2 11,2 %; Y2 11,2 %; **T3 y T1 solo 4,5 % cada una** (el 9,0 % en total).
+
+**Duración (en compases):** la sílaba acentuada dura de media **0,233** (mediana 0,188) y la átona **0,169** (mediana 0,125). **El 45,8 % de las acentuadas dura una negra o más, frente al 23,9 % de las átonas.**
+
+**Altura:** una sílaba es **más aguda que ambas vecinas** en el **18,8 %** de las acentuadas y solo en el **8,3 %** de las átonas.
+
+**Qué dice esto para componer [D]:**
+1. La regla "sílaba fuerte en tiempo fuerte" **se cumple como tendencia fuerte, no como ley**: el 79 % de las sílabas en el tiempo 1 y el 74 % en el tiempo 3 son acentuadas, pero **uno de cada cinco** no lo es.
+2. **Lo más infrecuente (y lo que más "suena mal")** es una sílaba átona en tiempo 1 o 3 (9 % de las átonas) y una acentuada en Y1 o Y3 (22-29 % de esas posiciones).
+3. El acento también se marca por **duración** (casi el doble de probabilidad de ser larga) y, en menor medida, por **altura** (picos melódicos).
+4. Más de la mitad de las sílabas acentuadas **no están en tiempo 1 ni en tiempo 3**: la prosodia se cuida en la melodía, no solo en el compás.
+5. **Umbrales iniciales para un comprobador [D]**, a calibrar por idioma y estilo: señalar como sospechosa una línea donde una sílaba átona recibe un tiempo 1 o 3 *y* una nota larga; o una acentuada va en Y1/Y3 con una nota corta. Estas cifras sirven solo para **inglés de rock y pop 1950-1990**.
+
 ---
 
 ## 7. Lo que sigue sin cubrir

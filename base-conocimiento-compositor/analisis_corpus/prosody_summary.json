@@ -1,0 +1,90 @@
+{
+ "canciones": 80,
+ "silabas_con_acento_codificado": 22117,
+ "distribucion_acento_%": {
+  "0": 52.6,
+  "1": 45.4,
+  "2": 1.9
+ },
+ "silabas_4/4": 22024,
+ "posicion_%_de_todas_las_silabas": {
+  "otro": 16.2,
+  "Y4": 12.3,
+  "T1": 12.0,
+  "T4": 10.7,
+  "Y2": 10.6,
+  "T2": 10.5,
+  "T3": 9.5,
+  "Y3": 9.1,
+  "Y1": 9.0
+ },
+ "acentuada_(1)_por_posicion_%": {
+  "otro": 35.0,
+  "Y4": 48.2,
+  "T1": 79.1,
+  "T4": 36.1,
+  "Y2": 42.3,
+  "T2": 41.6,
+  "T3": 73.8,
+  "Y3": 22.4,
+  "Y1": 28.7
+ },
+ "atona_(0)_por_posicion_%": {
+  "otro": 62.8,
+  "Y4": 51.0,
+  "T1": 19.7,
+  "T4": 60.8,
+  "Y2": 55.4,
+  "T2": 56.1,
+  "T3": 25.0,
+  "Y3": 75.9,
+  "Y1": 69.0
+ },
+ "donde_caen_las_acentuadas_%": {
+  "T1": 20.8,
+  "T3": 15.4,
+  "Y4": 13.1,
+  "otro": 12.5,
+  "Y2": 9.9,
+  "T2": 9.6,
+  "T4": 8.5,
+  "Y1": 5.7,
+  "Y3": 4.5
+ },
+ "donde_caen_las_atonas_%": {
+  "otro": 19.3,
+  "Y3": 13.2,
+  "T4": 12.4,
+  "Y4": 11.9,
+  "Y1": 11.8,
+  "T2": 11.2,
+  "Y2": 11.2,
+  "T3": 4.5,
+  "T1": 4.5
+ },
+ "acentuadas_en_tiempo_%": 54.4,
+ "atonas_en_tiempo_%": 32.6,
+ "acentuadas_en_tiempos_1_o_3_%": 36.3,
+ "atonas_en_tiempos_1_o_3_%": 9.0,
+ "acentuadas_en_tiempo_1_%": 20.8,
+ "atonas_en_tiempo_1_%": 4.5,
+ "duracion_mediana_compases": {
+  "acentuada": 0.188,
+  "atona": 0.125
+ },
+ "duracion_media_compases": {
+  "acentuada": 0.233,
+  "atona": 0.169
+ },
+ "sílaba_larga_>=0.25_compas_%": {
+  "acentuada": 45.8,
+  "atona": 23.9
+ },
+ "mas_aguda_que_vecinas_%": {
+  "acentuada": 18.8,
+  "atona": 8.3
+ },
+ "atonas_en_T1_%_de_las_T1": 19.7,
+ "acentuadas_%_de_las_T1": 79.1,
+ "silabas_por_cancion_mediana": 258.0
+}
