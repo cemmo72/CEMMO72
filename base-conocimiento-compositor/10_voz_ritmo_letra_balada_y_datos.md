@@ -1,0 +1,93 @@
+# Voz, pulso y compás, herramientas de Pattison, balada, estadísticas y análisis de corpus (cuarta pasada)
+
+Continuación de `09`. Se leyeron las páginas completas salvo donde se marca. Sin temas legales; no se reproducen letras. Fecha: 2026-12-06.
+
+Etiquetas: **[L]** leído en el texto de la página · **[W]** Wikipedia (secundaria) · **[M]** medido por mí sobre un corpus (código y método descritos) · **[B]** bloqueado o sin verificar · **[D]** diseño mío.
+
+---
+
+## 1. La voz humana: registros, rangos y passaggio (para escribir a la medida del cantante)
+
+Fuente: Wikipedia, leída en texto completo (con disputas señaladas); casi todas las cifras de registros y passaggio vienen del libro de Richard Miller y se presentan como "propuestas", no como consenso. [W] [Vocal register](https://en.wikipedia.org/wiki/Vocal_register) · [Voice type](https://en.wikipedia.org/wiki/Voice_type) · [Vocal range](https://en.wikipedia.org/wiki/Vocal_range) · [Passaggio](https://en.wikipedia.org/wiki/Passaggio) · [Belting](https://en.wikipedia.org/wiki/Belting_(music)) · [Falsetto](https://en.wikipedia.org/wiki/Falsetto) · [Fach](https://en.wikipedia.org/wiki/Fach)
+
+- **Registros (ciencia del habla):** cuatro, de grave a agudo: *vocal fry*, **modal**, **falsete** y **silbido**. El modal es la voz normal del habla y de la mayoría del canto; un cantante entrenado puede emitir dos octavas o más. El falsete se solapa con el modal unas tres a cinco notas y suena "de flauta", con pocos armónicos y menos variación dinámica y de timbre. En pedagogía vocal el número de registros va de **1 a 7 según el autor, sin consenso**.
+- **Pecho, mixta, cabeza:** pecho = registro más grave de los tres; "mixta" = zona intermedia (Miller: "medio bajo" mayormente pecho con algo de cabeza; "medio alto" al revés); cabeza = zona aguda sin ser falsete ni forzada. **Belting** = llevar la voz de pecho por encima del *passaggio* con una proporción de voz de cabeza; se llama también "pecho alto" o voz mixta; es un término descriptivo del uso de un registro. Las fuentes no coinciden en si "mixta" y *belting* son lo mismo, ni en su riesgo (unos hablan de constricción sin técnica, otros de que es seguro como "grito suave").
+- **Passaggio:** zona de transición entre registros (también *break* o *lift*). Mujeres: dos (*primo* y *secondo*). Hombres: se debate si uno o dos. Ubicaciones de Miller (primo; secondo): soprano E♭4; F♯5. Mezzo E4; E5 o F5. Contralto G♯4/A4; D5. Tenor lírico D4; G4. Barítono lírico B3; E4. Bajo-barítono A3; D4. Fuentes distintas dan el paso de pecho a cabeza en E4, F4, G4, D4 o C♯4 según voz y autor.
+- **Rangos orientativos de tipos de voz** (aproximados): soprano C4–C6; mezzo A3–A5; contralto F3–F5; tenor C3–C5; barítono A2–A4; bajo E2–E4. El rango "útil" es menor que el máximo.
+- **Tesitura frente a rango:** la clasificación se basa en la **tesitura** (la zona donde la voz está más cómoda la mayor parte del tiempo), que pesa más que el rango. Lo más arriesgado es el agudo forzado: practicar por encima de la mejor tesitura de la persona aumenta la tensión y el riesgo de nódulos; los extremos del rango exigen una emisión "muy cuidadosa"; cantar grave es menos dañino salvo que se fuerce. El *passaggio* son zonas inestables; una grieta puede corregirse cambiando de vocal.
+- **Consecuencias para componer [D]:** (1) fijar la tesitura del cantante y escribir la mayor parte de la melodía ahí; (2) reservar los picos de altura para momentos emocionales (acorde con el consejo de §ya leído en `09`); (3) evitar que frases largas cuelguen justo en el *passaggio*; (4) permitir transposición; (5) para cada línea, indicar el registro previsto (pecho/mixta/cabeza/falsete).
+
+---
+
+## 2. Pulso, división, compás y tempo (definiciones leídas)
+
+[W] [Beat](https://en.wikipedia.org/wiki/Beat_(music)) · [Meter](https://en.wikipedia.org/wiki/Metre_(music)) · [Time signature](https://en.wikipedia.org/wiki/Time_signature) · [Tempo](https://en.wikipedia.org/wiki/Tempo) · [Tuplet](https://en.wikipedia.org/wiki/Tuplet) · [Swing](https://en.wikipedia.org/wiki/Swing_time) · [Backbeat](https://en.wikipedia.org/wiki/Beat_(music)) · [Four on the floor](https://en.wikipedia.org/wiki/Four_on_the_floor_(music)) · [Groove](https://en.wikipedia.org/wiki/Groove_(music)) · [Rubato](https://en.wikipedia.org/wiki/Tempo_rubato) · [Anacrusis](https://en.wikipedia.org/wiki/Anacrusis)
+
+- **Pulso (*beat*):** unidad básica de tiempo, el pulso regular del nivel mensural. Los niveles métricos más rápidos que el pulso son **divisiones**; los más lentos, **múltiplos**. **Subdivisión:** empieza dos niveles por debajo del pulso (con negra como pulso, al dividir en semicorcheas); otra página la define como la figura siguiente más corta que el pulso (**discrepancia entre páginas**). **Downbeat:** primer tiempo del compás. **Upbeat:** último tiempo del compás anterior.
+- **Compás (*meter*):** patrón regular y recurrente de tiempos fuertes y débiles; los puntos métricos no siempre suenan, pero se implican. Por número de tiempos: duple, triple, cuádruple; más de cuatro: quíntuple, séptuple. **Simple:** cada tiempo se divide en dos (numerador 2, 3, 4…). **Compuesto:** cada tiempo se divide en tres (numerador 6, 9, 12, que cuenta divisiones, no tiempos): 6/8 compuesto duple, 9/8 triple, 12/8 cuádruple. Un compás de 5 se trata como 3+2 o 2+3.
+- **Lectura del compás:** el número inferior es la figura contada (potencia de 2); el superior, cuántas de esas figuras hay por compás. Pulso habitual: **60 a 140 por minuto** (según la página).
+- **Tempo:** velocidad en pulsos por minuto; a menudo indica también carácter. Tabla de la página, "muy aproximada" en 4/4: Largo 40–66; Adagio 44–76; Andante 56–108; Moderato 108–120; Allegro 120–156; Vivace 156–176; Presto 168–200. Una marca verbal no permite deducir un metrónomo.
+- **Tresillos y tuplets:** dividir el pulso en un número de partes iguales distinto del que permite el compás; tresillo = tres figuras ocupan lo que normalmente ocupan dos.
+- **Swing:** alargar y acortar alternadamente la primera y la segunda nota de pares de subdivisiones. Razones del texto: *straight* 1:1; *swing suave* entre 1:1 y 2:1; *swing de tresillo* 2:1; *swing duro* entre 2:1 y 3:1; 3:1 con puntillo. En jazz "suele estar entre 1:1 y 3:1"; es más amplia a tempos lentos y más estrecha a tempos rápidos. **Shuffle:** la primera nota de un par puede durar el doble o más que la segunda.
+- **Backbeat:** acentuación sincopada en el contratiempo; en 4/4 son los tiempos 2 y 4. **Four on the floor:** acentos uniformes con bombo en cada tiempo (1, 2, 3, 4), asociado a disco y música electrónica de baile.
+- **Groove:** sensación de "feel"; según Pressing, fenómeno cognitivo que surge de patrones rítmicos concurrentes alineados con pulsos recurrentes; según Coquelet, tocar ligeramente antes o después del pulso.
+- **Rubato:** libertad expresiva con aceleraciones y frenados; "tiempo robado" de un compás para dárselo a otro; el acompañamiento puede mantener un pulso estricto mientras la melodía es flexible.
+- **Anacrusa (*pickup*):** nota o grupo que precede al primer tiempo fuerte de un compás dentro de una frase; refuerza el primer tiempo; el primer compás completo tras la anacrusa es el compás 1; en poesía, sílabas átonas extramétricas al inicio del verso.
+- **Elección de tempo en composición [B/débil]:** un blog (Fast Rhymes, 2025, sin autor, rangos sin respaldo empírico) propone 60–80 intimista, 80–110 relajado con *groove*, 110–130 enérgico o bailable, 130+ urgente; texto triste sobre tempo alegre da efecto agridulce. **No usar como dato.** [L] [Fast Rhymes](https://fastrhymes.com/blog/the-role-of-tempo-in-songwriting-how-speed-affects-your-songs-feel)
+
+---
+
+## 3. Más herramientas de Pat Pattison (su sitio oficial)
+
+[L] [Lyric tips](https://www.patpattison.com/pat-s-lyric-tips) · [POV](https://www.patpattison.com/pov) · [Productive repetition](https://www.patpattison.com/productive-repetition) · [Setting words to music](https://www.patpattison.com/setting-words-to-music) · [Rhythms and variations](https://www.patpattison.com/rhythms-and-variations) · [Rhyme schemes](https://www.patpattison.com/copy-of-pov-verse-development) · [Making Metaphors II](https://americansongwriter.com/making-metaphors-part-ii-exercises/)
+
+- **Metáforas, ejercicios:** (1) con otras personas, hacer listas arbitrarias de cinco adjetivos y cinco sustantivos, combinar pares y escribir una frase por cada uno; (2) igual con **verbos y sustantivos** (da mejores resultados; los verbos son los "amplificadores de potencia"); (3) pares sustantivo-sustantivo escritos en las tres formas de identidad expresada; (4) cinco pasos: cinco adjetivos → un sustantivo para cada uno; cinco sustantivos → un verbo; cinco verbos → un sustantivo; cinco sustantivos → un adjetivo (incluye participios); cinco sustantivos → otro sustantivo.
+- **Símil frente a metáfora:** el símil no transfiere el foco, la metáfora sí; varias comparaciones → símil; una comparación sostenida en toda la canción → metáfora. **"Tocar en una tonalidad":** agrupar palabras de la "tonalidad" de una palabra central (por ejemplo *marea* o *luna*) y combinarlas en frases cortas.
+- **Punto de vista:** preguntas base: **¿quién habla?, ¿a quién?, ¿por qué?** Primera persona narrativa (una historia con lección para el oyente, "plano medio") frente a **dirección directa** (hablar al interlocutor, "primer plano"); según Pattison, la canción debe tratar del oyente, no del cantante. Hacer una **revisión de punto de vista** con los cuatro puntos de vista antes de cerrar la canción y fijar el punto de vista antes de construir los versos. "You" puede ser singular, plural, genérico o equivalente a "yo"; si hay contraste implícito, se acentúa y va en tiempo fuerte.
+- **Repetición productiva:** (1) en preguntas con pronombre interrogativo, quitar el pronombre y repetir el auxiliar (*"Who do you love?"* → *"Do you love?"*); (2) en presente de primera o segunda persona, quitar el sujeto para aislar el verbo y crear un mandato (no funciona en tercera); (3) en pasado o futuro, usar el infinitivo (*to*) para crear un mandato en presente.
+- **Prosodia, método:** decir la línea varias veces sin escucharse, luego despacio, y anotar qué sílabas suben de tono; comprobar que las acentuadas caen en tiempos fuertes y que las átonas no; las frases musicales deben coincidir con las ideas de la letra (si una pausa corta una idea, se pierde el sentido); distinguir "what's" interrogativo (acentuado) del relativo (átono); lema: **"preservar la forma natural del lenguaje"**.
+- **Ritmo y variaciones:** un patrón establecido crea expectativa; la síncopa es una sílaba átona en posición fuerte que la rompe; la variación debe lograrse **ordenando las sílabas naturales**, no torciendo la acentuación de las palabras; usar el patrón para apoyar el significado.
+- **Esquemas de rima y movimiento:** las mismas palabras con distinto esquema cambian el "movimiento": **aabb** (se detiene cada dos versos), **abab** (unidades de cuatro), **xxaa** (rima sorpresa al final), **abba** (ondulante, nostálgico), más rima interna. Consejo: "probar siempre las opciones". Poner las imágenes primero: cuanto antes aparece una imagen, antes la canción se vuelve sobre el oyente.
+- **No leídos (enlaces del menú):** "Looking for the Perfect Match", "Developing Verse Ideas", "Co-Writing", "Structure Creates Expectations", "Language & Songwriting", "Lyric & Melodic Phrases", "Body Language of Your Song", "The Art of Phrasing".
+
+---
+
+## 4. La balada: narración cantada (lo leído)
+
+[W] [Ballad](https://en.wikipedia.org/wiki/Ballad) · [Child Ballads](https://en.wikipedia.org/wiki/Child_Ballads) · [Murder ballad](https://en.wikipedia.org/wiki/Murder_ballad) · [Broadside ballad](https://en.wikipedia.org/wiki/Broadside_ballad) · [Refrain](https://en.wikipedia.org/wiki/Refrain) · [Strophic form](https://en.wikipedia.org/wiki/Strophic_form) · [Through-composed](https://en.wikipedia.org/wiki/Through-composed_music)
+
+- **Balada:** forma de verso, a menudo narrativa y cantada; sin estructura prescrita; muchas usan cuartetas ABCB o ABAB; los pareados son raros; suele ser concisa y apoyarse en **imágenes más que en descripción**. La repetición puede ser del cuarto verso de estrofas sucesivas, de los versos tercero y cuarto, o de estrofas enteras; los **refranes** se incluyen en cada estrofa. Nacieron como canciones de baile con refrán. Tres clases: tradicional, *broadside* (hoja impresa por un lado, desde el siglo XVI, a menudo con el título de una melodía conocida) y literaria.
+- ***Child Ballads*:** 305 baladas inglesas y escocesas recopiladas por Francis James Child (1882-1898); más pesadas y oscuras.
+- **Balada de asesinato:** subgénero que narra un suceso y a veces antecedentes y consecuencias; tres perspectivas: la del asesino, la de la víctima y la distante.
+- **Refrán frente a estribillo:** el refrán es la línea repetida dentro de una sección, con la misma melodía y rimas; puede ser independiente de la narración o portar contenido narrativo; el estribillo es una sección formal aparte.
+- **Estrófica** (la misma música en cada estrofa, AAA) frente a ***through-composed*** (música nueva en cada estrofa; "Erlkönig" de Schubert; pocas canciones populares la usan).
+- **No confirmado:** técnicas de compresión narrativa (empezar en la crisis, repetición incremental, saltar y detenerse). La página de "repetición incremental" de Wikipedia redirige a un método de estudio y no sirve. [B]
+
+---
+
+## 5. Estadísticas de listas de éxitos con fuente (limitadas)
+
+- **Tempo y modo en el Hot 100 (Schellenberg y von Scheve, divulgado por Scientific American, 2012):** el tempo medio bajó de **116 BPM en los años 60 a unos 100 en los 2000**; las canciones pasaron de menos de 3 minutos a unos 4; el **modo mayor** pasó de ~85 % en los 60 a ~40 % en los 2000. No da tamaño de muestra y no se leyó el artículo original. [L] [Scientific American](https://www.scientificamerican.com/article/scientists-discover-trends-in-pop-music/)
+- **Variabilidad de tempo (Carter y von Appen, *Intégral*, 2025):** sobre 255 sencillos del Hot 100 (1966-1995) hay fuerte caída de variabilidad de tempo desde 1979 por click tracks y secuenciación. Solo el resumen. [L] [Intégral](https://theory.esm.rochester.edu/integral/?p=9705)
+- **Cifras de BPM medio por década, claves más comunes y cuota de menor en top 10:** vienen de resúmenes de búsqueda o páginas no abiertas (Towards Data Science 403, Rolling Stone 402). **No usar.** [B]
+- **Ad-libs y ganchos vocales (iZotope, Daniel Dixon, 2018):** el auge de los ad-libs "los ha hecho tan importantes, si no más, que las voces principales"; se usan como firma sonora; funcionan en rutina de llamada y respuesta; técnica: doblar una sola palabra o frase con distinta voz o efecto. [L] [iZotope](https://www.izotope.com/en/learn/vocal-production-tips-6-ways-to-create-magic-vocal-moments) · [Berklee, topline](https://online.berklee.edu/takenote/what-is-topline-songwriting/)
+- **[D]** El programa no debe fijar un tempo "típico": debe medirse por género y año con datos propios (ver §6).
+
+---
+
+## 6. Análisis propio de un corpus de canciones populares (medido, reproducible)
+
+**Corpus:** colección Essen de canciones populares incluida en la librería de análisis music21 (baladas alemanas, canciones infantiles, canciones de Erk, Böhme, Fink, Zuccalmaglio, canciones de Luxemburgo, Irlanda, Chequia y **canciones populares chinas** del grupo "han") más *Aird's Airs* (melodías escocesas). **Método:** se tomó la voz superior de cada melodía; se estimó la tonalidad con el analizador de la librería; se midieron intervalos, ámbito, posición del clímax, grados de escala, repetición de compases y forma por grupos de cuatro compases (semejanza de intervalos ≥ 0,7). **Código:** `analyze.py` (en el entorno de trabajo; ver §7 para su inclusión en el repositorio).
+
+*(Resultados de este corpus: se añaden en la sección 6.1 cuando termina el cálculo.)*
+
+---
+
+## 7. Lo que sigue sin cubrir
+
+1. **Compresión narrativa en la balada** y su fuente académica (Gummere, *The Popular Ballad*; no leído).
+2. **Pedagogía vocal rigurosa** más allá de Wikipedia (Miller, Sundberg): solo secundaria.
+3. **Tempo y tonalidad en pop actual con datos abiertos:** no hay fuente abierta leída con muestra y fecha; habría que medir sobre un corpus propio de pop con licencia de análisis.
+4. **BMI** (siete artículos), **Hooktheory**, **Soundfly:** inaccesibles.
+5. **Libros primarios** de Webb, Perricone, Davis, Blume.
+6. **Prueba ciega con compositores profesionales** para medir "nivel de experto".
