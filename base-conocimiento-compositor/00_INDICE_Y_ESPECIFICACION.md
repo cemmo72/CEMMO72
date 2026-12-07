@@ -1,6 +1,6 @@
 # Índice de la base de conocimiento y especificación del programa compositor
 
-Documento de entrada. Reúne qué hay en cada archivo, qué valores medidos puede usar el programa como punto de partida, qué comprobaciones automáticas necesita y qué falta. Fecha: 2026-12-06.
+Documento de entrada. Reúne qué hay en cada archivo, qué valores medidos puede usar el programa como punto de partida, qué comprobaciones automáticas necesita y qué falta. Fecha: 2026-12-07.
 
 Reglas de todo el repositorio: cada dato lleva su fuente o su método; lo medido por mí se marca **[M]** y su código está en `analisis_corpus/`; lo propuesto como diseño se marca **[D]**; lo no verificado se dice. No incluye temas legales ni comerciales.
 
@@ -19,6 +19,7 @@ Reglas de todo el repositorio: cada dato lleva su fuente o su método; lo medido
 | `10_voz_ritmo_letra_balada_y_datos.md` | Voz humana, pulso y compás, herramientas de Pattison, balada y **seis medidas sobre corpus** (melodías, armonía, prosodia del inglés, melodía-acordes, letras). |
 | `11_datos_medidos_espanol_y_otras_fuentes.md` | Verso español (4.466 sonetos), armonía de cuatro colecciones de pop-rock y de partituras de estándares (Wikifonia). |
 | `12_letras_y_poesia_medidas_por_idioma_y_genero.md` | Letras en español, árabe, mandarín y por género en inglés; metros persas; pantun; gacela; telugu; sílaba por nota en canciones infantiles coreanas e inglesas. |
+| `13_datos_medidos_pop909_mpb_gtsinger.md` | Melodía y acordes de POP909 (909 canciones); armonía de 500 piezas de música popular brasileña (MPB Corpus); notas por sílaba en chino, coreano, japonés e inglés y melodía por idioma (GTSinger, 9 idiomas). |
 | `analisis_corpus/` | Código y resultados de todas las medidas. |
 
 ---
@@ -36,7 +37,7 @@ Todos son **a priori** que el programa debe poder **sustituir por perfiles medid
 | Frase mediana | 8 notas, 1,25 compases | `10` §6.4 |
 | Final de frase en tónica / quinta / 3.ª mayor | 38,4 / 15,7 / 11,8 % | `10` §6.4 |
 | Notas del acorde (total / tiempo 1 / final de frase) | 61,6 / 69,2 / 73,2 % | `10` §6.5 |
-| Notas por sílaba | inglés 1,13 (8,4 % de sílabas melismáticas); canciones infantiles: **coreano 1,00**, inglés 1,03 | `10` §6.6, `12` §5e |
+| Notas por sílaba | inglés 1,13 (8,4 % de sílabas melismáticas); canciones infantiles: **coreano 1,00**, inglés 1,03; GTSinger: inglés 1,02, coreano 1,09, japonés 1,10, chino 1,21 | `10` §6.6, `12` §5e, `13` §3 |
 | Ritmo: inicios en tiempo / "y" / semicorchea | 42 / 36 / 22 % | `10` §6.4 |
 
 ### 2.2 Armonía
@@ -103,17 +104,18 @@ Las sílabas acentuadas son más largas (46 % ≥ una negra frente al 24 %) y m�
 | Inglés | sí | **sí** (rock/pop 1950-1990; géneros) | **sí** |
 | Español | sí | letras urbanas, versos cultos (sonetos) | parcial (rima sí; sílabas no validadas) |
 | Árabe | sí | letras (rap, pop) | aproximada |
-| Mandarín | sí | letras (rima mal medida) | parcial |
+| Mandarín | sí | letras (rima mal medida); **GTSinger: 1,21 notas por carácter** | parcial |
 | Persa, urdu | sí | metros (118.802 poemas) y gacelas | — |
 | Malayo/indonesio | sí | pantun (3.152) | aproximada |
 | Telugu, cingalés, hindi, turco | parcial | longitud de línea o nada | — |
-| Coreano | solo reglas (fuentes) | **solo canciones infantiles (CSD, 50): 1,00 nota por sílaba** | — |
+| Coreano | solo reglas (fuentes) | canciones infantiles (CSD, 50): 1,00 nota por sílaba; **GTSinger: 1,09** y melodía | — |
 | Japonés, portugués, francés, alemán, italiano, ruso, suajili y el resto | solo reglas (fuentes) | **sin datos abiertos de canciones** | — |
 
 ## 6. Lo que falta de verdad
-1. **Pop actual (posterior a 2002) y géneros latinos, africanos y asiáticos** con anotaciones abiertas (acordes, melodía, letra alineada).
-2. **Sílabas por nota** fuera del inglés y del coreano infantil (español, portugués, japonés, árabe, hindi…).
+1. **Géneros salsa, reggaeton, africanos y árabes** con acordes y melodía abiertos. Cubierto en parte: pop (POP909) y música popular brasileña (MPB Corpus), medidos en `13`.
+2. **Sílabas por nota en español, portugués, árabe, hindi y otros.** Medido en `13` §3: inglés, coreano, japonés y chino. En español, italiano, francés, alemán y ruso la partitura de GTSinger agrupa sílabas y no sirve.
 3. **Herramientas validadas** de sílabas y rima para casi todos los idiomas.
 4. **Libros primarios** (Webb, Perricone, Davis, Blume) y artículos de BMI.
 5. **Sonido y producción** como identidad de la canción.
-6. **Prueba ciega con compositores profesionales.**
+6. **Letras alineadas a nota** (DALI, acceso restringido, no solicitado).
+7. **Prueba ciega con compositores profesionales.**

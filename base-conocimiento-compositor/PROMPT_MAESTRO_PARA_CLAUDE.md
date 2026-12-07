@@ -13,7 +13,7 @@
 ```
 Lee por completo, en este orden:
 1) base-conocimiento-compositor/PROMPT_MAESTRO_PARA_CLAUDE.md  (este documento: qué construir y cómo)
-2) base-conocimiento-compositor/BASE_COMPLETA_UNIFICADA.md     (todo el conocimiento, íntegro; son los 13 documentos 00-12)
+2) base-conocimiento-compositor/BASE_COMPLETA_UNIFICADA.md     (todo el conocimiento, íntegro; son los 14 documentos 00-13)
 3) base-conocimiento-compositor/analisis_corpus/               (código y resultados de las medidas)
 No omitas nada de lo que dicen. Después construye el programa por las fases de la sección 12, con pruebas automáticas
 en cada fase, sin saltarte ninguna comprobación. No inventes datos: si algo no está en la documentación, di que
@@ -405,6 +405,11 @@ Detalle adicional en `10` §6.1 y §6.4 (frase, clímax, grados, ritmo) y `12` �
 | Compás | — | — | — | — | 4/4 69 %, 3/4 13 %, 2/2 12 % |
 Fuentes: `10` §6.2, `11` §2-3. **Nota:** en USPop2002 y RWC-Pop la colección no trae tonalidad anotada; solo se usan sus medidas **independientes de la tonalidad** (calidad de acorde, movimiento de raíz, vocabulario). **Límite:** sin datos abiertos de pop posterior a 2002 ni de géneros latinos, africanos o asiáticos (salvo RWC-Pop).
 
+### 7.2b Perfiles de armonía y melodía adicionales (`13`) [M]
+- **POP909** (909 canciones, tonalidad y acordes estimados por algoritmo): intervalos repetida 23,2 / grado 44,4 / tercera 17,8 / 4.ª-5.ª 10,9 / ≥8 st 3,8 %; ámbito mediano 18 st; 64,6 % de notas de melodía en el acorde; 14 acordes distintos por canción; grados I 23 / V 19 / IV 14 / ♭VII 8 / vi 9 %; cuarta↑ 27 %.
+- **MPB Corpus** (500 piezas brasileñas): 72 % mayor; 32 acordes por pieza, 10 distintos (Jobim 15, Rita Lee 5); I 27 / V 18 / II 12 / IV 12 / VI 9 %; cuarta↑ **34 %**; m7 14 %, dominante 7.ª 13 %, M7 7 %, triada simple 10 %; dominantes secundarios ≈ 15 %. Varía mucho entre compositores: usar el perfil del compositor, no uno «MPB» único.
+- **Melodía por idioma (GTSinger, 9 idiomas, frases cortas):** grado 45-56 %, repetida 17-30 % (coreano 30, japonés 27, inglés 22), 4.ª-5.ª 6-12 %, ámbito por frase 8-11 st (`13` §3.4).
+
 ### 7.3 Letra (inglés, 80 canciones y 7.935 por género) y otros idiomas
 - **Inglés rock/pop 1950-1990:** mediana 38 líneas, 6 palabras y **7 sílabas por línea** (IQR 5-9; 6-8 sílabas en el 51 %); estrofas de 4 líneas 31 %; líneas repetidas 41 %; razón entre palabras distintas y totales (TTR) 0,39; "yo" 8,2 % y "tú" 4,1 % de las palabras; rima adyacente: ninguna 64 %, idéntica 15 %, perfecta 10,5 %, asonante 9 %; **53 % de líneas riman o repiten palabra final con otra de su estrofa** (`10` §6.6).
 - **Inglés por género** (7.935 canciones): hip hop 61 líneas, 10 sílabas/línea, 20 % repetidas, vocab. 0,59; pop 47 %; electrónica 51 %; country/jazz con rima perfecta ~10-11 % (`12` §5).
@@ -424,6 +429,8 @@ Duración media de la sílaba acentuada 0,233 compases vs. 0,169 la átona (46 %
 
 ### 7.5 Notas por sílaba
 Inglés pop-rock 1,13 (8,4 % de sílabas melismáticas; melisma de 2 notas 70,5 %); **coreano infantil 1,000** y **inglés infantil 1,027** (`10` §6.6, `12` §5e).
+
+**GTSinger (`13` §3), notas por sílaba [M]:** inglés **1,02**, coreano **1,09**, japonés **1,10** (por kana), chino **1,21** (por carácter). Sílabas con 1 nota: 81-93 %. **Español, italiano, francés, alemán y ruso: sin dato válido** (la partitura agrupa sílabas); usar 1,0-1,2 como suposición **marcada como tal** y declararlo al usuario.
 
 ---
 

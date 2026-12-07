@@ -1,0 +1,173 @@
+{
+ "Spanish": {
+  "segmentos": 1232,
+  "palabras_con_nota": 13919,
+  "notas": 17122,
+  "núcleos_silábicos": 24364,
+  "notas_por_sílaba": 0.703,
+  "palabras_donde_notas==sílabas_%": 53.5,
+  "palabras_melismáticas_(más_notas_que_sílabas)_%": 4.1,
+  "palabras_con_menos_notas_que_sílabas_%": 42.4,
+  "intervalos_%": {
+   "grado (1-2)": 48.8,
+   "tercera (3-4)": 18.6,
+   "repetida": 17.8,
+   "4ª-5ª (5-7)": 9.9,
+   "salto ≥8": 4.9
+  },
+  "ámbito_mediano_st_por_segmento": 10,
+  "duración_de_nota_mediana_s": 0.432
+ },
+ "Italian": {
+  "segmentos": 805,
+  "palabras_con_nota": 7295,
+  "notas": 11212,
+  "núcleos_silábicos": 13758,
+  "notas_por_sílaba": 0.815,
+  "palabras_donde_notas==sílabas_%": 49.7,
+  "palabras_melismáticas_(más_notas_que_sílabas)_%": 11.4,
+  "palabras_con_menos_notas_que_sílabas_%": 38.9,
+  "intervalos_%": {
+   "grado (1-2)": 54.3,
+   "tercera (3-4)": 16.7,
+   "repetida": 16.1,
+   "4ª-5ª (5-7)": 8.8,
+   "salto ≥8": 4.1
+  },
+  "ámbito_mediano_st_por_segmento": 9,
+  "duración_de_nota_mediana_s": 0.536
+ },
+ "French": {
+  "segmentos": 1128,
+  "palabras_con_nota": 10728,
+  "notas": 14862,
+  "núcleos_silábicos": 14385,
+  "notas_por_sílaba": 1.033,
+  "palabras_donde_notas==sílabas_%": 70.4,
+  "palabras_melismáticas_(más_notas_que_sílabas)_%": 15.8,
+  "palabras_con_menos_notas_que_sílabas_%": 13.8,
+  "intervalos_%": {
+   "grado (1-2)": 51.1,
+   "repetida": 17.9,
+   "tercera (3-4)": 17.8,
+   "4ª-5ª (5-7)": 10.2,
+   "salto ≥8": 3.1
+  },
+  "ámbito_mediano_st_por_segmento": 9,
+  "duración_de_nota_mediana_s": 0.5
+ },
+ "German": {
+  "segmentos": 1448,
+  "palabras_con_nota": 13208,
+  "notas": 16233,
+  "núcleos_silábicos": 19516,
+  "notas_por_sílaba": 0.832,
+  "palabras_donde_notas==sílabas_%": 66.2,
+  "palabras_melismáticas_(más_notas_que_sílabas)_%": 6.9,
+  "palabras_con_menos_notas_que_sílabas_%": 26.9,
+  "intervalos_%": {
+   "grado (1-2)": 47.2,
+   "tercera (3-4)": 18.4,
+   "repetida": 17.6,
+   "4ª-5ª (5-7)": 12.2,
+   "salto ≥8": 4.6
+  },
+  "ámbito_mediano_st_por_segmento": 10.0,
+  "duración_de_nota_mediana_s": 0.497
+ },
+ "Russian": {
+  "segmentos": 729,
+  "palabras_con_nota": 5303,
+  "notas": 6340,
+  "núcleos_silábicos": 9593,
+  "notas_por_sílaba": 0.661,
+  "palabras_donde_notas==sílabas_%": 51.5,
+  "palabras_melismáticas_(más_notas_que_sílabas)_%": 1.8,
+  "palabras_con_menos_notas_que_sílabas_%": 46.7,
+  "intervalos_%": {
+   "grado (1-2)": 48.5,
+   "repetida": 19.9,
+   "tercera (3-4)": 18.8,
+   "4ª-5ª (5-7)": 9.1,
+   "salto ≥8": 3.7
+  },
+  "ámbito_mediano_st_por_segmento": 8,
+  "duración_de_nota_mediana_s": 0.562
+ },
+ "Japanese": {
+  "segmentos": 832,
+  "palabras_con_nota": 12967,
+  "notas": 14311,
+  "núcleos_silábicos": 15733,
+  "notas_por_sílaba": 0.91,
+  "palabras_donde_notas==sílabas_%": 77.8,
+  "palabras_melismáticas_(más_notas_que_sílabas)_%": 6.7,
+  "palabras_con_menos_notas_que_sílabas_%": 15.5,
+  "intervalos_%": {
+   "grado (1-2)": 45.8,
+   "repetida": 25.9,
+   "tercera (3-4)": 14.7,
+   "4ª-5ª (5-7)": 9.9,
+   "salto ≥8": 3.7
+  },
+  "ámbito_mediano_st_por_segmento": 10,
+  "duración_de_nota_mediana_s": 0.375
+ },
+ "Chinese": {
+  "segmentos": 3049,
+  "palabras_con_nota": 45018,
+  "notas": 54456,
+  "núcleos_silábicos": 45018,
+  "notas_por_sílaba": 1.21,
+  "palabras_donde_notas==sílabas_%": 80.9,
+  "palabras_melismáticas_(más_notas_que_sílabas)_%": 19.1,
+  "palabras_con_menos_notas_que_sílabas_%": 0.0,
+  "intervalos_%": {
+   "grado (1-2)": 56.1,
+   "repetida": 16.9,
+   "tercera (3-4)": 15.2,
+   "4ª-5ª (5-7)": 8.3,
+   "salto ≥8": 3.5
+  },
+  "ámbito_mediano_st_por_segmento": 11.0,
+  "duración_de_nota_mediana_s": 0.349
+ },
+ "Korean": {
+  "segmentos": 1032,
+  "palabras_con_nota": 22976,
+  "notas": 24897,
+  "núcleos_silábicos": 22976,
+  "notas_por_sílaba": 1.084,
+  "palabras_donde_notas==sílabas_%": 92.9,
+  "palabras_melismáticas_(más_notas_que_sílabas)_%": 7.1,
+  "palabras_con_menos_notas_que_sílabas_%": 0.0,
+  "intervalos_%": {
+   "grado (1-2)": 46.6,
+   "repetida": 29.9,
+   "tercera (3-4)": 14.4,
+   "4ª-5ª (5-7)": 6.2,
+   "salto ≥8": 3.0
+  },
+  "ámbito_mediano_st_por_segmento": 10.0,
+  "duración_de_nota_mediana_s": 0.268
+ },
+ "English": {
+  "segmentos": 2065,
+  "palabras_con_nota": 27761,
+  "notas": 34109,
+  "núcleos_silábicos": 33407,
+  "notas_por_sílaba": 1.021,
+  "palabras_donde_notas==sílabas_%": 77.4,
+  "palabras_melismáticas_(más_notas_que_sílabas)_%": 12.1,
+  "palabras_con_menos_notas_que_sílabas_%": 10.5,
+  "intervalos_%": {
+   "grado (1-2)": 50.7,
+   "repetida": 21.7,
+   "tercera (3-4)": 17.3,
+   "4ª-5ª (5-7)": 8.2,
+   "salto ≥8": 2.2
+  },
+  "ámbito_mediano_st_por_segmento": 9,
+  "duración_de_nota_mediana_s": 0.361
+ }
+}
