@@ -1,4 +1,4 @@
-# 13. Datos medidos: pop moderno (POP909), música popular brasileña (MPB Corpus) y sílabas por nota en nueve idiomas (GTSinger)
+# 13. Datos medidos: pop (POP909 y Hooktheory), música popular brasileña (MPB Corpus), sílabas por nota en nueve idiomas (GTSinger) y melodía vocal árabe (AMICOR)
 
 Fecha: 2026-12-07. Continúa `10`, `11` y `12`. Cada cifra sale de código propio en `analisis_corpus/` (marca **[M]**). Lo que no se pudo medir bien se dice y se marca **[X]**. Sin temas legales.
 
@@ -8,7 +8,8 @@ En `00` figuraba como hueco «pop posterior a 2002», «géneros latinos» y «s
 
 | Hueco | Fuente usada | Estado |
 |---|---|---|
-| Melodía y acordes de pop (colección más reciente que las de 1950-2002) | POP909 (909 canciones; MIDI de melodía y acordes) | **Medido** (§1) |
+| Melodía, ritmo y acordes de pop (colecciones más recientes que las de 1950-2002) | POP909 (909 canciones; MIDI) y **Hooktheory** (13.700 canciones, 22.870 secciones con melodía y acordes en pulsos) | **Medido** (§1 y §6) |
+| Melodía vocal árabe | AMICOR (improvisación vocal y de laúd, 6.751 frases vocales, texto) | **Medido** con límites (§7) |
 | Armonía y melodía latina | MPB Corpus v1.1 (500 piezas de 10 compositores brasileños) | **Medido** armonía y grados; contorno y ritmo sin descodificar (§2) |
 | Sílabas por nota fuera del inglés | GTSinger (9 idiomas, 12.320 segmentos con partitura) | **Válido** para chino, coreano, japonés e inglés; **no válido** para español y el resto de idiomas alfabéticos (§3) |
 | DALI (letra+nota alineadas) | Zenodo, acceso restringido | No solicitado |
@@ -119,14 +120,70 @@ Mediana (cuartil 1 - cuartil 3): coreano 21 (17-27); japonés 15 (12-19); chino 
 
 ## 4. Qué cambia para el programa
 
-1. **Armonía:** el perfil por defecto sigue siendo el pop-rock de `10` §6.2, pero hay ahora tres perfiles medidos distintos (pop-rock 1950-90, POP909, MPB) más los estándares de `11`. El programa debe poder elegir uno y no mezclarlos.
-2. **Sílabas por nota:** valores medidos para inglés, coreano, japonés y chino; norma «1 por sílaba» con 8-20 % de sílabas melismáticas.
-3. **Español, italiano, francés, alemán, ruso, portugués, árabe, hindi, turco y suajili:** siguen sin dato medido de sílabas por nota. El programa debe tratarlo como parámetro configurable con el valor 1,0-1,2 como suposición, y marcarlo así.
-4. **Gestión del dato:** los archivos de cada colección no se redistribuyen; solo se cita la fuente y se guardan las estadísticas.
+1. **Armonía y melodía:** hay perfiles medidos distintos (pop-rock 1950-90, POP909, Hooktheory, MPB, estándares de `11`, vocal árabe). El programa debe poder elegir uno y no mezclarlos.
+2. **Ritmo melódico:** ahora hay posición de inicio por pulso y duraciones medidas en una colección grande (Hooktheory §6), no solo en canciones infantiles.
+3. **Sílabas por nota:** valores medidos para inglés, coreano, japonés y chino; norma «1 por sílaba» con 8-20 % de sílabas con más de una nota.
+4. **Español, italiano, francés, alemán, ruso, portugués, árabe, hindi, turco y suajili:** siguen sin dato medido de sílabas por nota. El programa debe tratarlo como parámetro configurable con el valor 1,0-1,2 como suposición, y marcarlo así.
+5. **Gestión del dato:** los archivos de cada colección no se redistribuyen; solo se cita la fuente y se guardan las estadísticas.
+
+---
+
+## 6. Hooktheory (TheoryTab) [M]
+
+**Fuente:** Donahue et al., *Melody transcription via generative pre-training* (arXiv 2212.01884); repositorios `chrisdonahue/sheetsage` y `chrisdonahue/sheetsage-data`, archivo `Hooktheory.json.gz` (26.175 anotaciones de usuarios de Hooktheory, melodía y acordes en pulsos, tonalidad y compás). Licencia CC BY-NC-SA 3.0. Código: `hooktheory_stats.py`; resultado: `hooktheory_summary.json`.
+
+**Cautelas.** Son **secciones** (mediana 8 compases, 44 notas), no canciones enteras; las transcribe gente aficionada de una plataforma abierta; no sé el idioma ni el género de cada canción. Usé las 22.870 anotaciones con melodía y armonía, una sola tonalidad y un solo compás: 13.700 canciones de 5.638 artistas. 1.154.364 notas.
+
+| Variable | Hooktheory | POP909 | Pop-rock 1950-90 |
+|---|---|---|---|
+| Modo | mayor 48,6 / menor natural 41,0 / otros modos 10,4 % | 55 / 45 % | — |
+| Compás | 4/4 91 %, 6/4 4,8 %, 3/4 3,6 % | — | — |
+| Intervalo repetido | 22,2 % | 23,2 % | 31,4 % |
+| Grado (1-2 st) | 41,9 % | 44,4 % | 41,7 % |
+| Tercera (3-4 st) | 17,4 % | 17,8 % | 18,2 % |
+| 4.ª-5.ª (5-7 st) | 12,3 % | 10,9 % | 6,7 % |
+| Salto ≥ 8 st | 6,1 % | 3,8 % | 2,0 % |
+| Ámbito mediano por sección | 12 st (53 % ≤ una octava, 84 % ≤ 19 st) | 18 st por canción | 17 st por canción |
+| Notas de melodía en el acorde | 67,2 % (71,0 % en el pulso) | 64,6 % | 61,6 % |
+| Acordes distintos por sección (mediana) | 5 | 14 por canción | 5-11 |
+| Acordes por compás (mediana) | 1,2 | — | 1 por acorde |
+
+**Grados de la melodía (semitonos sobre la tónica):** I 21,3; V 17,2; II 12,5; IV 10,7; ♭III 9,3; III 9,3; ♭VII 6,0; VI 5,7; VII 3,7; ♭VI 2,8; ♯IV 0,9; ♭II 0,6 %. La nota ♭III + III suma 18,6 %: la melodía mezcla ambas terceras mucho más de lo que sugeriría una escala mayor o menor pura.
+
+**Ritmo de la melodía (rasgo nuevo, medido en pulsos):**
+- Duración de nota: corchea (1/2 pulso) 44,8 %; negra 23,7 %; ≤ 1/4 de pulso 20,1 %; 1,5 pulsos 4,6 %; blanca 3,2 %; 3-4 pulsos 2,9 %; más de 4 pulsos 0,7 %.
+- Inicio dentro del pulso: **en el pulso 48,1 %; en la mitad (corchea) 36,5 %; en el cuarto (semicorchea) 15,2 %**; tresillo 0,1 %.
+- Inicio por pulso en 4/4: 1.º 25,5 %; 2.º 24,6 %; 3.º 23,8 %; 4.º 26,1 % (casi uniforme: no hay «pulso débil» en el reparto de inicios de nota).
+- Entre notas: sin pausa 90,3 %; pausa menor que un pulso 5,7 %; 1-3 pulsos 3,5 %; ≥ 4 pulsos 0,5 %.
+
+**Armonía:** raíz por grado: I 30,0; V 15,9; IV 15,0; ♭VII 7,9; ♭VI 7,8; VI 6,6; II 5,9; ♭III 4,9; III 3,3 %. Movimiento de raíz ascendente: repetición 25,8; cuarta 15,6; quinta 12,8; segunda mayor 12,3; ♭VII↓ (10 st) 8,5; sexta mayor 4,8; ♭VI 4,6 %. Calidades: mayor 47,8; menor 24,2; m7 7,7; 7.ª de dominante 4,5; maj7 4,2; sus4 1,5; dim 1,4; sus2 0,9 %; 5,7 % otras (extendidos); inversión en 14,4 %. Primer acorde: I 63 %, IV 12 %, ♭VI 8 %. Último: I 29 %, V 27,5 %, IV 13 %, ♭VII 10 %. **Las secuencias de cuatro acordes más frecuentes:** I-IV-I-IV 1,2 %; IV-I-IV-I 1,0 %; I-V-I-V 0,9 %; I-V-VI-IV 0,6 % de los tramos. Ninguna domina: no hay una «progresión universal».
+
+**Lectura.** En una colección de 13.700 canciones, la melodía tiene más saltos de cuarta o más (18 % frente al 9 % del pop-rock de 1950-90) y repite menos la nota (22 % frente al 31 %). La raíz de los acordes parece más variada y la sección termina en la quinta tantas veces como en la tónica (los finales de sección suspensivos son frecuentes). Son rasgos de una muestra de transcripciones de usuarios, que no es lo mismo que las canciones.
+
+---
+
+## 7. AMICOR (melodía vocal árabe) [M]
+
+**Fuente:** Al-Ghawanmeh, Jensenius y Smaïli, *Arab Music Improvisation Corpus for Research (AMICOR)*, repositorio `FadiGhawanmeh/AMICOR`. Frases de improvisación (mawwal) en ocho maqamat, transcritas a texto: una letra de la a a la g para el grado de la escala (sin octava) y un número de 1 a 8 para la duración cuantizada. Archivos «Clean corpus»: `vocal.txt` y `oud.txt`. Código: `amicor_stats.py`; resultado: `amicor_summary.json`.
+
+**Cautelas.** No son canciones con letra sino improvisación vocal y de laúd. Los grados van sin octava (un salto de octava cuenta como repetición) y sin microtonos. Descarté 84 líneas vocales con formato roto.
+
+| Variable | Vocal (6.751 frases, 86.742 notas) | Laúd (6.799 frases) |
+|---|---|---|
+| Notas por frase (mediana; cuartiles) | 10 (6-17) | 20 (11-33) |
+| Movimiento entre notas: por grado / repetida / ±2 grados / ±3 | **76,8 / 8,5 / 11,9 / 2,8 %** | 55,2 / 26,5 / 15,5 / 2,8 % |
+| Último grado de la frase: 1.º / 2.º / 5.º / 4.º | 36,3 / 15,3 / 12,9 / 12,2 % | 54,1 / 8,0 / 11,4 / 8,2 % |
+| Primer grado de la frase: 1.º / 3.º / 4.º / 7.º | 23,9 / 15,5 / 13,8 / 13,3 % | 38,0 / 14,6 / 11,2 / 12,2 % |
+| Duración cuantizada 1 (la más corta) / 2 / 3 / 8 (la más larga) | 33,2 / 19,5 / 14,6 / 5,8 % | 8,6 / 24,7 / 28,2 / 3,5 % |
+| Última nota con la duración más larga (8) | 17,8 % | 38,9 % |
+
+**Lectura.** La línea vocal árabe improvisada se mueve por grados conjuntos en el 77 % de los casos (frente al 42-44 % del pop) y casi no repite nota (8,5 % frente al 22-31 %). Cuatro de cada diez frases terminan en la tónica del maqam. Es melodía vocal de improvisación, no canción estrófica: no sirve para sustituir el perfil del pop árabe moderno, que sigue sin datos.
+
+---
 
 ## 5. Sigue pendiente
-1. Letras alineadas a nota en español y portugués (DALI, si se concede el acceso, o un corpus propio).
-2. Acordes y melodía de salsa, reggaeton, músicas africanas y árabes.
+1. Letras alineadas a nota en español y portugués (DALI, con acceso restringido y no solicitado).
+2. Acordes y melodía de salsa y reggaeton (solo hay un conjunto de pulsos para salsa y otro comercial de pago para reggaetón), de músicas africanas (solo conjuntos comerciales) y de pop árabe con letra.
 3. Descodificación del contorno y ritmo del MPB (leer el repositorio de `ProjetoMPB`).
-4. POP909: verificar con una muestra la exactitud de acordes y tonalidades.
+4. POP909 y Hooktheory: verificar con una muestra la exactitud de acordes y tonalidades.
 5. Prueba ciega con compositores profesionales.

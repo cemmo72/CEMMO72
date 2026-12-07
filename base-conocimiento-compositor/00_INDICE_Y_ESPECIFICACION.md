@@ -19,7 +19,7 @@ Reglas de todo el repositorio: cada dato lleva su fuente o su método; lo medido
 | `10_voz_ritmo_letra_balada_y_datos.md` | Voz humana, pulso y compás, herramientas de Pattison, balada y **seis medidas sobre corpus** (melodías, armonía, prosodia del inglés, melodía-acordes, letras). |
 | `11_datos_medidos_espanol_y_otras_fuentes.md` | Verso español (4.466 sonetos), armonía de cuatro colecciones de pop-rock y de partituras de estándares (Wikifonia). |
 | `12_letras_y_poesia_medidas_por_idioma_y_genero.md` | Letras en español, árabe, mandarín y por género en inglés; metros persas; pantun; gacela; telugu; sílaba por nota en canciones infantiles coreanas e inglesas. |
-| `13_datos_medidos_pop909_mpb_gtsinger.md` | Melodía y acordes de POP909 (909 canciones); armonía de 500 piezas de música popular brasileña (MPB Corpus); notas por sílaba en chino, coreano, japonés e inglés y melodía por idioma (GTSinger, 9 idiomas). |
+| `13_datos_medidos_pop909_mpb_gtsinger.md` | Melodía, ritmo y acordes de POP909 (909 canciones) y Hooktheory (13.700 canciones, 1,15 millones de notas); armonía de 500 piezas brasileñas (MPB Corpus); notas por sílaba en chino, coreano, japonés e inglés y melodía por idioma (GTSinger); melodía vocal árabe (AMICOR). |
 | `analisis_corpus/` | Código y resultados de todas las medidas. |
 
 ---
@@ -112,7 +112,7 @@ Las sílabas acentuadas son más largas (46 % ≥ una negra frente al 24 %) y m�
 | Japonés, portugués, francés, alemán, italiano, ruso, suajili y el resto | solo reglas (fuentes) | **sin datos abiertos de canciones** | — |
 
 ## 6. Lo que falta de verdad
-1. **Géneros salsa, reggaeton, africanos y árabes** con acordes y melodía abiertos. Cubierto en parte: pop (POP909) y música popular brasileña (MPB Corpus), medidos en `13`.
+1. **Salsa, reggaeton, músicas africanas y pop árabe con letra** con acordes y melodía abiertos (solo hay conjuntos comerciales de pago o de pulsos). Cubierto en parte y medido en `13`: pop (POP909, Hooktheory), música brasileña (MPB Corpus) e improvisación vocal árabe (AMICOR).
 2. **Sílabas por nota en español, portugués, árabe, hindi y otros.** Medido en `13` §3: inglés, coreano, japonés y chino. En español, italiano, francés, alemán y ruso la partitura de GTSinger agrupa sílabas y no sirve.
 3. **Herramientas validadas** de sílabas y rima para casi todos los idiomas.
 4. **Libros primarios** (Webb, Perricone, Davis, Blume) y artículos de BMI.
