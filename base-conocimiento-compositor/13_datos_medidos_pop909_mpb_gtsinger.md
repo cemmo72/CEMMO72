@@ -11,7 +11,8 @@ En `00` figuraba como hueco «pop posterior a 2002», «géneros latinos» y «s
 | Melodía, ritmo y acordes de pop (colecciones más recientes que las de 1950-2002) | POP909 (909 canciones; MIDI) y **Hooktheory** (13.700 canciones, 22.870 secciones con melodía y acordes en pulsos) | **Medido** (§1 y §6) |
 | Melodía vocal árabe | AMICOR (improvisación vocal y de laúd, 6.751 frases vocales, texto) | **Medido** con límites (§7) |
 | Armonía y melodía latina | MPB Corpus v1.1 (500 piezas de 10 compositores brasileños) | **Medido** armonía y grados; contorno y ritmo sin descodificar (§2) |
-| Sílabas por nota fuera del inglés | GTSinger (9 idiomas, 12.320 segmentos con partitura) | **Válido** para chino, coreano, japonés e inglés; **no válido** para español y el resto de idiomas alfabéticos (§3) |
+| Sílabas por nota fuera del inglés | GTSinger (§3) y **MIDIs de karaoke de Lakh MIDI, con la sílaba pegada a cada nota** (§8) | **Medido** en inglés, español, portugués, francés, italiano, alemán, holandés, indonesio, coreano, japonés y chino |
+| Contraste entre estrofa, estribillo, pre-estribillo y puente | Hooktheory con nombre de sección (§9) | **Medido** |
 | DALI (letra+nota alineadas) | Zenodo, acceso restringido | No solicitado |
 
 Siguen sin cubrir: salsa, reggaeton y músicas africanas y árabes con melodía y acordes abiertos (la búsqueda solo mostró un conjunto de pulsos de salsa); letras alineadas a nota en español, portugués, italiano, francés, alemán y ruso.
@@ -94,7 +95,7 @@ Siguen sin cubrir: salsa, reggaeton y músicas africanas y árabes con melodía 
 
 Esto concuerda con `10` §6.6 (rock en inglés 1,13) y `12` §5e (canciones infantiles: coreano 1,00; inglés 1,03). **Regla de partida para el programa:** una nota por sílaba como norma en cualquier idioma; un 8-20 % de sílabas con más de una nota, según idioma (menos en japonés y coreano que en chino).
 
-### 3.3 Por qué el español no vale
+### 3.3 Por qué el español de GTSinger no vale (el español válido está en §8)
 Con las sílabas calculadas con `spanish_verse.py` (separador propio, validado solo al 82 % en `11`), el español sale a **0,71 notas por sílaba** y las palabras de 3 sílabas llevan 1,51 notas de media. Eso significa que la partitura agrupa varias sílabas en una nota (o no transcribe todas las notas), no que se cante así. En inglés, donde las sílabas salen del diccionario CMU, la misma medida da 1,02. **Descarto la cifra del español, del italiano, del francés, del alemán y del ruso.** Lo único firme para ellos es la cantidad de notas por palabra (1,23 español; 1,53 italiano; 1,38 francés; 1,23 alemán; 1,19 ruso), y esa cifra no se puede convertir en sílabas por nota sin un corpus alineado de verdad.
 
 ### 3.4 Melodía por idioma (intervalos entre notas sucesivas) [M]
@@ -122,9 +123,10 @@ Mediana (cuartil 1 - cuartil 3): coreano 21 (17-27); japonés 15 (12-19); chino 
 
 1. **Armonía y melodía:** hay perfiles medidos distintos (pop-rock 1950-90, POP909, Hooktheory, MPB, estándares de `11`, vocal árabe). El programa debe poder elegir uno y no mezclarlos.
 2. **Ritmo melódico:** ahora hay posición de inicio por pulso y duraciones medidas en una colección grande (Hooktheory §6), no solo en canciones infantiles.
-3. **Sílabas por nota:** valores medidos para inglés, coreano, japonés y chino; norma «1 por sílaba» con 8-20 % de sílabas con más de una nota.
-4. **Español, italiano, francés, alemán, ruso, portugués, árabe, hindi, turco y suajili:** siguen sin dato medido de sílabas por nota. El programa debe tratarlo como parámetro configurable con el valor 1,0-1,2 como suposición, y marcarlo así.
-5. **Gestión del dato:** los archivos de cada colección no se redistribuyen; solo se cita la fuente y se guardan las estadísticas.
+3. **Sílabas por nota** (§3 y §8): medidas en inglés, español, portugués, francés, italiano, alemán, holandés, indonesio, coreano, japonés y chino. Norma «1 por sílaba» con 5-13 % de sílabas con más de una nota; el alemán lleva más melismas.
+4. **Estructura de contraste** (§9): subir el registro del estribillo, mantener el rango y la densidad, y terminar pre-estribillo y puente en V.
+5. **Idiomas sin dato de sílabas por nota** (ruso, árabe, hindi, turco, suajili y otros): usar 1,0-1,2 como suposición marcada como tal.
+6. **Gestión del dato:** los archivos de cada colección no se redistribuyen; solo se cita la fuente y se guardan las estadísticas.
 
 ---
 
@@ -181,9 +183,62 @@ Mediana (cuartil 1 - cuartil 3): coreano 21 (17-27); japonés 15 (12-19); chino 
 
 ---
 
+## 8. Sílabas por nota en MIDIs de karaoke (Lakh MIDI), por idioma [M]
+
+**Fuente:** Colin Raffel, Lakh MIDI Dataset (`lmd_full`, 176.000 MIDIs). Los MIDIs de karaoke llevan **un evento de letra por sílaba en el instante de su nota**, lo que da la alineación sílaba-nota directamente. Código: `lakh_karaoke_stats.py` (procesa el archivo en streaming y no guarda texto de letras, solo estadísticas por canción) y `lakh_karaoke_aggregate.py`; resultado: `lakh_karaoke_summary.json`.
+
+**Método.** De los 176.000 MIDIs, 24.076 tienen eventos de letra. Para cada uno elegí la pista cuyas notas coinciden (±1/8 de pulso) con al menos el 70 % de los eventos de letra (pista vocal). Idioma: detector `lingua` con confianza ≥ 0,9. Descarté 573 canciones cuyos eventos son palabras enteras y no sílabas (media de grupos de vocales por evento > 1,3) y 108 de idioma incierto. Notas por sílaba = número de inicios de nota de la pista vocal entre un evento de letra y el siguiente.
+
+**Cautelas.** Transcripciones de aficionados al karaoke, sobre todo de canciones comerciales; no sé el año ni el género de cada una. El inicio dentro del pulso y los intervalos son menos fiables que las sílabas por nota (MIDIs sin cuantizar, doblados a octavas): los doy solo orientativos. El resultado «Latin» (55 canciones) es una detección errónea de idioma y lo descarto.
+
+| Idioma | Canciones | Sílabas | Notas por sílaba | Sílabas con 1 / 2 / 3 / 4+ notas | Sílabas por verso: mediana (cuartiles) |
+|---|---|---|---|---|---|
+| Inglés | 9.854 | 2.872.208 | **1,14** (mediana por canción 1,05) | 91,5 / 5,2 / 1,4 / 2,0 % | 6 (5-8) |
+| Italiano | 1.518 | 535.319 | **1,09** | 94,2 / 3,6 / 0,9 / 1,3 % | 6 (5-8) |
+| Alemán | 1.375 | 468.118 | **1,26** | 87,3 / 5,1 / 2,1 / 5,6 % | 7 (5-8) |
+| Portugués | 1.242 | 443.131 | **1,08** | 94,9 / 3,5 / 0,7 / 0,9 % | 7 (5-9) |
+| Francés | 1.092 | 360.037 | **1,07** | 95,4 / 2,8 / 0,9 / 0,9 % | 7 (5-8) |
+| **Español** | **661** | **240.687** | **1,13** (mediana por canción 1,02) | **92,5 / 4,1 / 1,3 / 2,1 %** | **7 (6-9)** |
+| Holandés | 51 | 14.890 | 1,17 | 91,0 / 3,8 / 2,2 / 2,9 % | 7 (5-8) |
+| Indonesio | 31 | 8.629 | 1,09 | 93,2 / 5,4 / 0,8 / 0,6 % | 10 (6-13) |
+
+**Lectura.** Con una muestra grande y una alineación real, la norma es la misma en todos los idiomas: **una sílaba, una nota** (87-95 % de las sílabas), con un 5-13 % de sílabas con dos o más notas. El inglés da 1,14 en 9.854 canciones (GTSinger 1,02; rock 1,13; ver `10` §6.6), lo que refuerza la cifra. **El alemán es el idioma con más melismas (12,8 % de sílabas con 2 o más notas)**; el francés, el portugués y el italiano, los que menos (4,6-5,8 %). Un verso cantado dura de 6 a 7 sílabas en mediana (de 5 a 9 entre los cuartiles) en los idiomas europeos: más corto que los versos cultos (`11` §1: 11 sílabas) y casi igual que los 7 del inglés de `10` §6.6.
+
+---
+
+## 9. Contraste entre secciones (Hooktheory, con el nombre de sección) [M]
+
+**Fuente:** `Hooktheory_Raw.json.gz` (campo de sección) unido a `Hooktheory.json.gz`. Código: `hooktheory_sections.py`; resultado: `hooktheory_sections_summary.json`. Secciones con melodía y armonía: estribillo 7.579, estrofa 5.734, intro 2.766, pre-estribillo 1.343, puente 1.038, outro 457. Comparaciones por pares dentro de la misma canción: estrofa-estribillo 2.842 canciones; estrofa-pre-estribillo 874; estrofa-puente 608; estribillo-puente 659.
+
+**Por sección (media o mediana):**
+
+| Sección | Compases (mediana) | Notas por pulso | Altura media (st) | Ámbito (st) | Repetición de nota | Empieza en I | Termina en I | Termina en V |
+|---|---|---|---|---|---|---|---|---|
+| Estrofa | 9 | 1,12 | 7,1 | 12 | 22,6 % | **77 %** | 31 % | 28,5 % |
+| Pre-estribillo | 8 | 1,14 | 7,8 | 12 | 22,7 % | 37 % | 18 % | **35 %** |
+| Estribillo | 8 | 1,17 | 8,3 | 12 | 23,8 % | 58 % | 30 % | 26 % |
+| Puente | 9 | 1,09 | 8,1 | 12 | 21,9 % | 42 % | 19 % | **36 %** |
+| Intro | 8 | 1,26 | 7,9 | 12 | 16,6 % | 69 % | 28 % | 26 % |
+| Outro | 9 | 1,08 | 10,3 | 14 | 14,6 % | 56 % | **44 %** | 21 % |
+
+**Comparaciones dentro de la misma canción:**
+
+| Par | Canciones | La 2.ª sección es más aguda | Diferencia media de altura | Más notas por pulso | Más ámbito | Más acordes por compás |
+|---|---|---|---|---|---|---|
+| Estrofa → Estribillo | 2.842 | **66,4 %** | **+1,6 st** | 46,0 % | 46,8 % | 45,1 % |
+| Estrofa → Pre-estribillo | 874 | 63,8 % | +1,4 st | 46,3 % | 45,8 % | 42,8 % |
+| Estrofa → Puente | 608 | 65,0 % | +1,4 st | 43,6 % | 45,2 % | 42,1 % |
+| Estribillo → Puente | 659 | 49,0 % | -0,1 st | 45,4 % | 48,3 % | 37,2 % |
+
+**Lectura (lo que la medida dice y lo que no).**
+- **Lo que sí aparece:** el estribillo es más agudo que la estrofa de su propia canción en el 66 % de los casos, unos 1,6 semitonos de media; el pre-estribillo y el puente también. La estrofa empieza casi siempre en la tónica (77 %); el estribillo menos (58 %). El pre-estribillo y el puente terminan en el acorde de quinta grado más que las demás secciones (35-36 % frente a 26-28 %): señal armónica de «esto conduce a algo».
+- **Lo que no aparece:** el estribillo **no** tiene en general más notas por pulso, más rango ni más acordes que la estrofa (menos de la mitad de las parejas). La idea de que «el estribillo es más denso» no se sostiene en esta muestra; sí la de «más agudo». El rango mediano es de 12 semitonos en todas las secciones.
+- **Cautela:** son secciones transcritas por usuarios, no el reparto de una canción completa; «altura» usa octavas relativas anotadas por quien transcribe.
+
+---
+
 ## 5. Sigue pendiente
-1. Letras alineadas a nota en español y portugués (DALI, con acceso restringido y no solicitado).
-2. Acordes y melodía de salsa y reggaeton (solo hay un conjunto de pulsos para salsa y otro comercial de pago para reggaetón), de músicas africanas (solo conjuntos comerciales) y de pop árabe con letra.
-3. Descodificación del contorno y ritmo del MPB (leer el repositorio de `ProjetoMPB`).
-4. POP909 y Hooktheory: verificar con una muestra la exactitud de acordes y tonalidades.
-5. Prueba ciega con compositores profesionales.
+1. Acordes y melodía de salsa y reggaeton (solo hay un conjunto de pulsos para salsa y otro comercial de pago para reggaetón), de músicas africanas (solo conjuntos comerciales) y de pop árabe con letra.
+2. Descodificación del contorno y ritmo del MPB (leer el repositorio de `ProjetoMPB`).
+3. POP909 y Hooktheory: verificar con una muestra la exactitud de acordes y tonalidades.
+4. Prueba ciega con compositores profesionales.

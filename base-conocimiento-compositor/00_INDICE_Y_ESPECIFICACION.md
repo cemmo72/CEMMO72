@@ -19,7 +19,7 @@ Reglas de todo el repositorio: cada dato lleva su fuente o su método; lo medido
 | `10_voz_ritmo_letra_balada_y_datos.md` | Voz humana, pulso y compás, herramientas de Pattison, balada y **seis medidas sobre corpus** (melodías, armonía, prosodia del inglés, melodía-acordes, letras). |
 | `11_datos_medidos_espanol_y_otras_fuentes.md` | Verso español (4.466 sonetos), armonía de cuatro colecciones de pop-rock y de partituras de estándares (Wikifonia). |
 | `12_letras_y_poesia_medidas_por_idioma_y_genero.md` | Letras en español, árabe, mandarín y por género en inglés; metros persas; pantun; gacela; telugu; sílaba por nota en canciones infantiles coreanas e inglesas. |
-| `13_datos_medidos_pop909_mpb_gtsinger.md` | Melodía, ritmo y acordes de POP909 (909 canciones) y Hooktheory (13.700 canciones, 1,15 millones de notas); armonía de 500 piezas brasileñas (MPB Corpus); notas por sílaba en chino, coreano, japonés e inglés y melodía por idioma (GTSinger); melodía vocal árabe (AMICOR). |
+| `13_datos_medidos_pop909_mpb_gtsinger.md` | Melodía, ritmo y acordes de POP909 (909 canciones) y Hooktheory (13.700 canciones, 1,15 millones de notas); armonía de 500 piezas brasileñas (MPB Corpus); notas por sílaba en chino, coreano, japonés e inglés y melodía por idioma (GTSinger); melodía vocal árabe (AMICOR); **sílabas por nota en 8 idiomas con MIDIs de karaoke de Lakh (español: 661 canciones)**; contraste estrofa-estribillo-puente en Hooktheory. |
 | `analisis_corpus/` | Código y resultados de todas las medidas. |
 
 ---
@@ -37,7 +37,7 @@ Todos son **a priori** que el programa debe poder **sustituir por perfiles medid
 | Frase mediana | 8 notas, 1,25 compases | `10` §6.4 |
 | Final de frase en tónica / quinta / 3.ª mayor | 38,4 / 15,7 / 11,8 % | `10` §6.4 |
 | Notas del acorde (total / tiempo 1 / final de frase) | 61,6 / 69,2 / 73,2 % | `10` §6.5 |
-| Notas por sílaba | inglés 1,13 (8,4 % de sílabas melismáticas); canciones infantiles: **coreano 1,00**, inglés 1,03; GTSinger: inglés 1,02, coreano 1,09, japonés 1,10, chino 1,21 | `10` §6.6, `12` §5e, `13` §3 |
+| Notas por sílaba | inglés 1,13 (8,4 % de sílabas melismáticas); canciones infantiles: **coreano 1,00**, inglés 1,03; GTSinger: inglés 1,02, coreano 1,09, japonés 1,10, chino 1,21; **MIDIs de karaoke (Lakh): inglés 1,14, español 1,13, portugués 1,08, francés 1,07, italiano 1,09, alemán 1,26** | `10` §6.6, `12` §5e, `13` §3 y §8 |
 | Ritmo: inicios en tiempo / "y" / semicorchea | 42 / 36 / 22 % | `10` §6.4 |
 
 ### 2.2 Armonía
@@ -113,9 +113,8 @@ Las sílabas acentuadas son más largas (46 % ≥ una negra frente al 24 %) y m�
 
 ## 6. Lo que falta de verdad
 1. **Salsa, reggaeton, músicas africanas y pop árabe con letra** con acordes y melodía abiertos (solo hay conjuntos comerciales de pago o de pulsos). Cubierto en parte y medido en `13`: pop (POP909, Hooktheory), música brasileña (MPB Corpus) e improvisación vocal árabe (AMICOR).
-2. **Sílabas por nota en español, portugués, árabe, hindi y otros.** Medido en `13` §3: inglés, coreano, japonés y chino. En español, italiano, francés, alemán y ruso la partitura de GTSinger agrupa sílabas y no sirve.
+2. **Sílabas por nota en árabe, hindi, turco, ruso y suajili.** Medido en `13` §3 y §8: inglés, español, portugués, francés, italiano, alemán, holandés, indonesio, coreano, japonés y chino.
 3. **Herramientas validadas** de sílabas y rima para casi todos los idiomas.
 4. **Libros primarios** (Webb, Perricone, Davis, Blume) y artículos de BMI.
 5. **Sonido y producción** como identidad de la canción.
-6. **Letras alineadas a nota** (DALI, acceso restringido, no solicitado).
-7. **Prueba ciega con compositores profesionales.**
+6. **Prueba ciega con compositores profesionales.**

@@ -433,7 +433,9 @@ Duración media de la sílaba acentuada 0,233 compases vs. 0,169 la átona (46 %
 ### 7.5 Notas por sílaba
 Inglés pop-rock 1,13 (8,4 % de sílabas melismáticas; melisma de 2 notas 70,5 %); **coreano infantil 1,000** y **inglés infantil 1,027** (`10` §6.6, `12` §5e).
 
-**GTSinger (`13` §3), notas por sílaba [M]:** inglés **1,02**, coreano **1,09**, japonés **1,10** (por kana), chino **1,21** (por carácter). Sílabas con 1 nota: 81-93 %. **Español, italiano, francés, alemán y ruso: sin dato válido** (la partitura agrupa sílabas); usar 1,0-1,2 como suposición **marcada como tal** y declararlo al usuario.
+**GTSinger (`13` §3), notas por sílaba [M]:** inglés **1,02**, coreano **1,09**, japonés **1,10** (por kana), chino **1,21** (por carácter). Sílabas con 1 nota: 81-93 %. En español, italiano, francés, alemán y ruso la partitura de GTSinger no sirve; las cifras válidas vienen de **MIDIs de karaoke de Lakh** (`13` §8, sílaba pegada a cada nota): inglés **1,14** (9.854 canciones), italiano **1,09**, alemán **1,26**, portugués **1,08**, francés **1,07**, **español 1,13** (661 canciones, 240.687 sílabas; 92,5 % de las sílabas con una sola nota, 4,1 % con dos); versos cantados de 6-7 sílabas en mediana. Idiomas sin dato (ruso, árabe, hindi, turco, suajili): 1,0-1,2 como suposición marcada y declarada al usuario.
+
+**Contraste entre secciones (Hooktheory, `13` §9) [M]:** el estribillo es más agudo que la estrofa de su misma canción en el 66 % de los casos (+1,6 st de media); **no** tiene en general más notas por pulso, más rango ni más acordes. La estrofa empieza en I en el 77 %; pre-estribillo y puente terminan en V en el 35-36 % (estrofa y estribillo, 26-28 %).
 
 ---
 
